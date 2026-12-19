@@ -1,0 +1,26 @@
+from_class,from_label,to_class,to_label,pixels,percent_of_area
+2,Evergreen broadleaf forest,8,Woody savanna,118770,2.969
+2,Evergreen broadleaf forest,9,Savanna,100974,2.524
+9,Savanna,10,Grassland,76844,1.921
+10,Grassland,9,Savanna,68775,1.719
+2,Evergreen broadleaf forest,10,Grassland,60010,1.5
+8,Woody savanna,9,Savanna,50839,1.271
+8,Woody savanna,2,Evergreen broadleaf forest,36303,0.908
+9,Savanna,8,Woody savanna,32723,0.818
+9,Savanna,2,Evergreen broadleaf forest,16590,0.415
+11,Permanent wetland,2,Evergreen broadleaf forest,15886,0.397
+8,Woody savanna,10,Grassland,14259,0.356
+10,Grassland,2,Evergreen broadleaf forest,6863,0.172
+10,Grassland,8,Woody savanna,6452,0.161
+11,Permanent wetland,10,Grassland,6148,0.154
+11,Permanent wetland,9,Savanna,4735,0.118
+9,Savanna,12,Cropland,3788,0.095
+4,Deciduous broadleaf forest,9,Savanna,2917,0.073
+11,Permanent wetland,8,Woody savanna,2829,0.071
+10,Grassland,12,Cropland,2289,0.057
+2,Evergreen broadleaf forest,11,Permanent wetland,2237,0.056
+4,Deciduous broadleaf forest,2,Evergreen broadleaf forest,1525,0.038
+5,Mixed forest,9,Savanna,1373,0.034
+5,Mixed forest,2,Evergreen broadleaf forest,1350,0.034
+4,Deciduous broadleaf forest,10,Grassland,1281,0.032
+11,Permanent wetland,17,Water body,1081,0.027

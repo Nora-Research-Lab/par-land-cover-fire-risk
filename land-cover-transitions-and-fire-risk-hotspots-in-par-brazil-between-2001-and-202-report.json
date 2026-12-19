@@ -1,0 +1,1981 @@
+{
+  "title": "land-cover transitions and fire-risk hotspots in Pará, Brazil between 2001 and 2021.",
+  "conversationId": "conv-1797645951103-3j7t6",
+  "createdAt": "2026-12-19T02:05:51.103Z",
+  "updatedAt": "2026-12-19T02:15:26.738Z",
+  "exportedAt": "2026-12-19T02:16:37.026Z",
+  "turns": [
+    {
+      "id": "turn-1797645951100-p57e",
+      "kind": "chat",
+      "query": "So what analysis can we do today that would be ground breaking.",
+      "createdAt": "2026-12-19T02:05:51.102Z",
+      "submissionOptions": {
+        "outputs": [
+          "maps",
+          "charts",
+          "csv",
+          "statistics"
+        ],
+        "studyAreaMode": "location",
+        "hasManualOverrides": false
+      },
+      "assistantReply": "There are a handful of “high‑impact” analyses you can launch right now using the datasets we have in the live Lumens catalog. Below are some ideas that combine multiple data streams, address timely scientific or societal questions, and can be executed with a single run‑earth‑observation request (or a short series of them).\n\n| # | Core Idea | Datasets & Variables Involved | Why It’s Ground‑Breaking / High‑Impact |\n|---|-----------|------------------------------|----------------------------------------|\n| **1** | **Urban‑heat‑island (UHI) dynamics under changing precipitation** | • `modis_lst_day` / `modis_lst_night` (land‑surface temperature)  <br>• `chirps_precip_daily` (precipitation)  <br>• `era5_air_temp_monthly` (2 m air temperature)  <br>• `modis_landcover` (built‑up class) | Quantifies how daily temperature spikes in cities are amplified or dampened by recent rainfall patterns, a key piece for climate‑adaptation planning in megacities. |\n| **2** | **Early‑warning drought‑vegetation stress index** | • `modis_ndvi` or `viirs_ndvi` (NDVI)  <br>• `fldas_soil_moisture_monthly` (soil moisture)  <br>• `imerg_precip_monthly` (precipitation)  <br>• `era5_skin_temp_monthly` (skin temperature) | By merging vegetation greenness with soil‑moisture and precipitation anomalies, you can generate a composite “vegetation‑stress” metric that flags emerging drought weeks before yields decline. |\n| **3** | **Coastal water‑temperature‑ecosystem coupling** | • `noaa_oisst_daily` (sea‑surface temperature)  <br>• `jrc_surface_water` (surface‑water occurrence)  <br>• `modis_evi` (EVI) over adjacent mangrove/coastal wetlands | Links ocean heat spikes to changes in coastal wetland greenness and surface‑water extent, useful for coral‑reef and mangrove health monitoring. |\n| **4** | **Land‑cover change & fire‑risk hotspots** | • `modis_landcover` (yearly land‑cover)  <br>• `modis_lst_day` (temperature)  <br>• `chirps_precip_daily` (precipitation)  <br>• Optional: add a fire product (not in the current list, but you could request it later) | Identifies regions where recent conversion to grassland or shrubland, combined with high temperature and low rainfall, create new fire‑danger zones. |\n| **5** | **Trans‑boundary water‑availability trends** | • `jrc_monthly_water` (monthly water classification)  <br>• `fldas_air_temp_monthly` (air temperature)  <br>• `imerg_precip_monthly` (precipitation) | Tracks how surface‑water extent in shared river basins (e.g., Nile, Mekong) evolves with climate anomalies, informing water‑rights negotiations. |\n| **6** | **High‑resolution phenology shift detection** | • `viirs_ndvi` (500 m NDVI)  <br>• `modis_ndvi` (250 m NDVI)  <br>• `era5_air_temp_monthly` (temperature) | Compare the two NDVI products to validate phenology dates (green‑up, senescence) and detect systematic shifts linked to warming trends. |\n| **7** | **Agricultural heat‑stress risk mapping** | • `modis_lst_day` (daytime LST)  <br>• `modis_ndvi` (NDVI)  <br>• `fldas_soil_moisture_monthly` (soil moisture) | Calculates a “heat‑stress index” (high LST + low NDVI + low soil moisture) over cropland, flagging zones where yields could be compromised. |\n| **8** | **Permafrost thaw detection via surface‑temperature trends** | • `era5_skin_temp_monthly` (skin temperature)  <br>• `modis_lst_night` (night‑time LST)  <br>• `modis_landcover` (ice/snow class) | Night‑time warming is a sensitive indicator of permafrost degradation; combining with land‑cover masks isolates the most vulnerable tundra zones. |\n| **9** | **Climate‑resilience of protected areas** | • `jrc_surface_water` (water occurrence)  <br>• `modis_ndvi` (vegetation health)  <br>• `era5_air_temp_monthly` (temperature)  <br>• `modis_landcover` (protected‑area mask – you can upload a shapefile or use a known reserve name) | Shows whether protected lands are maintaining vegetation greenness and water availability under warming and drying trends. |\n| **10** | **Multi‑scale water‑budget balance for a watershed** | • `imerg_precip_monthly` (precip)  <br>• `fldas_soil_moisture_monthly` (soil moisture)  <br>• `jrc_monthly_water` (surface‑water extent)  <br>• `era5_air_temp_monthly` (temperature for evapotranspiration proxy) | By integrating precipitation, storage (soil + surface water), and temperature‑driven evapotranspiration, you can estimate net water balance trends for any basin (e.g., Colorado River, Amazon). |\n\n---\n\n### How to Turn One of These Ideas into a Concrete Run\n\n1. **Pick a geographic focus** – a city, watershed, country, or a bounding box.  \n2. **Select a time window** – e.g., the most recent 5 years, or a specific season (dry vs. wet).  \n3. **Define the output(s)** you need:  \n   * Time‑series chart (average temperature, NDVI, precipitation)  \n   * Spatial raster map (e.g., heat‑stress index)  \n   * Summary statistics (trend slope, anomaly magnitude)  \n\nWhen you’re ready, just tell me the number (or describe a variation) and the exact location/date you want, and I’ll fire off a `run_earth_observation_analysis` request that pulls the relevant layers, does the calculations, and returns the results.\n\n---\n\n#### Quick Example Prompt\n\n> “Run analysis #2 for the Sahel region (lat 13 N, lon 15 E) from 2015‑01‑01 to 2025‑12‑31, and give me a monthly composite of the drought‑stress index plus a trend line.”\n\nFeel free to tweak any of the ideas above or combine them—there’s a lot of flexibility, and the data are all ready to go. Let me know which one excites you most, or propose a new angle, and we’ll get the pipeline rolling!"
+    },
+    {
+      "id": "turn-1797646005142-l4kp",
+      "kind": "chat",
+      "query": "Land‑cover change & fire‑risk hotspots pick a good location.",
+      "createdAt": "2026-12-19T02:06:45.142Z",
+      "submissionOptions": {
+        "outputs": [
+          "maps",
+          "charts",
+          "csv",
+          "statistics"
+        ],
+        "studyAreaMode": "location",
+        "hasManualOverrides": false
+      },
+      "assistantReply": "To set up the land‑cover change & fire‑risk hotspot analysis, I need a few details:\n1. Which region or specific area would you like to study (e.g., a country, watershed, or a bounding‑box)?\n2. What time period should we analyze (e.g., 2000‑2020, last 5 years)?\n3. Which output(s) do you prefer – a map of hotspots, a time‑series of land‑cover change, summary statistics, or all of the above?\n\nYou can choose from the suggested locations below or provide your own:"
+    },
+    {
+      "id": "turn-1797646014326-lw72",
+      "kind": "chat",
+      "query": "Amazon basin, Brazil – 2001‑2021 – map + summary",
+      "createdAt": "2026-12-19T02:06:54.326Z",
+      "submissionOptions": {
+        "studyAreaMode": "location"
+      },
+      "error": {
+        "message": "400 {\"error\":{\"message\":\"Tool call validation failed: tool call validation failed: parameters for tool run_earth_observation_analysis did not match schema: errors: [`/dataset_key`: expected null or string, but got array]\",\"type\":\"invalid_request_error\",\"code\":\"tool_use_failed\",\"failed_generation\":\"{\\\"name\\\": \\\"run_earth_observation_analysis\\\", \\\"arguments\\\": {\\n  \\\"assistant_handoff\\\": \\\"Identify land‑cover change hotspots and fire‑risk zones in the Brazilian Amazon basin (2001‑2021).\\\",\\n  \\\"question\\\": \\\"Which locations in the Brazilian Amazon basin showed significant land‑cover change between 2001 and 2021 and also exhibit high fire‑risk conditions (high daytime land‑surface temperature and low precipitation) during the same period?\\\",\\n  \\\"dataset_key\\\": [\\\"modis_landcover\\\", \\\"modis_lst_day\\\", \\\"chirps_precip_daily\\\"],\\n  \\\"location_name\\\": \\\"Amazon Basin, Brazil\\\",\\n  \\\"study_area_mode\\\": \\\"location\\\",\\n  \\\"start_date\\\": \\\"2001-01-01\\\",\\n  \\\"end_date\\\": \\\"2021-12-31\\\",\\n  \\\"outputs\\\": [\\\"map\\\", \\\"summary\\\"]\\n}}\"}}",
+        "endpoint": "/api/chat",
+        "isNetworkError": false,
+        "timestamp": "2026-12-19T02:07:23.597Z"
+      }
+    },
+    {
+      "id": "turn-1797646062659-d8yv",
+      "kind": "chat",
+      "query": "Fix the location issue.",
+      "createdAt": "2026-12-19T02:07:42.660Z",
+      "submissionOptions": {
+        "outputs": [
+          "maps",
+          "charts",
+          "csv",
+          "statistics"
+        ],
+        "studyAreaMode": "location",
+        "hasManualOverrides": false
+      },
+      "assistantReply": "Tell me what you want to explore."
+    },
+    {
+      "id": "turn-1797646098343-rjs1",
+      "kind": "chat",
+      "query": "Land‑cover change & fire‑risk hotspots for a very sensitive location, suggest some.",
+      "createdAt": "2026-12-19T02:08:18.343Z",
+      "submissionOptions": {
+        "outputs": [
+          "maps",
+          "charts",
+          "csv",
+          "statistics"
+        ],
+        "studyAreaMode": "location",
+        "location": {
+          "name": "A Very Sensitive Location",
+          "country": "Suggest Some",
+          "admin_level": null,
+          "region_id": null
+        },
+        "hasManualOverrides": false
+      },
+      "assistantReply": "Here are a few “high‑sensitivity” places where land‑cover change and fire‑risk tend to overlap and where an analysis can be especially insightful:\n\n| # | Location (Country) | Why It’s Sensitive |\n|---|---------------------|--------------------|\n| **1** | **Eastern Amazon – State of Pará, Brazil** (≈ 2.5 ° S, -54 ° W) | Rapid deforestation front, expanding agriculture and cattle ranching, frequent slash‑and‑burn clearing, and a growing number of fire detections in previously intact forest. |\n| **2** | **Western Amazon – Madre de Dios, Peru** (≈ –12 ° S, -70 ° W) | Gold‑mining and illegal logging are driving forest loss; fires are used for land‑clearing and have spread into peat‑rich soils. |\n| **3** | **Congo Basin – Équateur Province, Democratic Republic of the Congo** (≈ 0 ° N, 22 ° E) | One of the world’s largest remaining tropical forests; logging roads open up fire‑prone savanna patches, and climate stress is increasing fire incidence. |\n| **4** | **Southeastern Australia – Victoria/Melbourne fringe** (≈ ‑38 ° S, 145 ° E) | Highly fire‑prone eucalyptus woodlands; recent land‑use change (urban expansion, agriculture) has altered fuel loads, leading to record‑breaking bushfires. |\n| **5** | **California – Sierra Nevada foothills (e.g., Placer County)** (≈ 39 ° N, ‑121 ° W) | Wildland‑urban interface is expanding; historic fire‑suppression plus recent drought have created extreme fire‑risk hotspots. |\n| **6** | **Borneo – Kalimantan (Indonesia)** (≈ ‑1 ° S, 114 ° E) | Massive peat‑forest conversion to oil‑palm plantations; peat fires generate huge smoke plumes and long‑lasting carbon emissions. |\n| **7** | **Mediterranean Spain – Andalusia (Sierra de Grazalema)** (≈ 36.9 ° N, ‑5.4 ° W) | Climate‑driven drying of shrubland, combined with land‑cover change from traditional grazing to shrub encroachment, fuels frequent wildfires. |\n\n**Pick one** (or suggest another) and I’ll run the land‑cover change + fire‑risk hotspot analysis for that area from **2001 – 2021**, delivering:\n\n* A **map** showing where land‑cover has shifted (e.g., forest → cropland, forest → grassland) and where fire‑risk (high temperature + low precipitation) is highest.  \n* A **summary** with statistics such as total area of each land‑cover transition, number of high‑risk pixels, and trend rates.\n\nJust let me know which number (or location) you’d like to proceed with!"
+    },
+    {
+      "id": "turn-1797646135769-43qo",
+      "kind": "analysis",
+      "query": "Let's use state of para in Eastern Amazon.",
+      "createdAt": "2026-12-19T02:08:55.769Z",
+      "submissionOptions": {
+        "studyAreaMode": "bounding_box",
+        "startDate": "2001-01-01",
+        "endDate": "2021-12-31",
+        "outputs": [
+          "maps",
+          "statistics"
+        ],
+        "datasetKey": "modis_landcover",
+        "band": "LC_Type1",
+        "qualityLevel": "moderate",
+        "boundingBox": {
+          "west": -58.89833,
+          "south": -9.84115,
+          "east": -45.9434,
+          "north": 2.59093
+        }
+      },
+      "assistantReply": "Identify land-cover transitions and fire-risk hotspots in Pará, Brazil between 2001 and 2021.",
+      "analysisId": "2870a1a4999142a482ed1d7a222ef856",
+      "provenance": "earth_engine",
+      "result": {
+        "analysisId": "2870a1a4999142a482ed1d7a222ef856",
+        "status": "completed",
+        "title": "Identify land-cover transitions and fire-risk hotspots in Pará, Brazil b",
+        "query": "Identify land-cover transitions and fire-risk hotspots in Pará, Brazil between 2001 and 2021.",
+        "summary": "I analysed MODIS Land Cover Type Yearly Global 500m (MCD12Q1.061) - IGBP classes (band LC_Type1, class) for bbox -58.8983,-9.8412,-45.9434,2.5909 over 2001-01-01 to 2021-12-31, using the annual record at 500 m native resolution and no product quality band available for filtering. 21 valid observation timestamps were retrieved and 110 of 110 analysis grid cells contained valid data.\n\nClass composition of valid pixels: Evergreen broadleaf forest (61.0%), Savanna (15.3%), Water body (10.2%), Grassland (6.3%).\n\nLand-cover change between 2001 and 2021: 16.20% of 3,999,980 compared pixels changed class.",
+        "keyFindings": [
+          "Dominant land-cover class is Evergreen broadleaf forest (bbox -58.8983,-9.8412,-45.9434,2.5909): 61.016 % of valid area"
+        ],
+        "keyFindingItems": [
+          {
+            "finding": "Dominant land-cover class is Evergreen broadleaf forest",
+            "value": 61.016,
+            "units": "% of valid area",
+            "location": "bbox -58.8983,-9.8412,-45.9434,2.5909",
+            "evidence": "class_composition.classes[0]"
+          }
+        ],
+        "measurements": [
+          {
+            "label": "Dominant land-cover class is Evergreen broadleaf forest",
+            "value": 61.016,
+            "unit": "% of valid area",
+            "context": "bbox -58.8983,-9.8412,-45.9434,2.5909"
+          },
+          {
+            "label": "Temporal Area Mean",
+            "value": 5.4163,
+            "unit": "class",
+            "uncertainty": "95% CI: 5.3588–5.4737",
+            "context": "21 timestamps"
+          },
+          {
+            "label": "Temporal Min / Max",
+            "value": "5.1808 – 5.5651",
+            "unit": "class",
+            "context": "2001 to 2021"
+          },
+          {
+            "label": "Spatial Grid Mean",
+            "value": 5.4114,
+            "unit": "class",
+            "context": "110 grid cells"
+          }
+        ],
+        "geographicalObservations": [
+          {
+            "region": "bbox -58.8983,-9.8412,-45.9434,2.5909",
+            "observation": "Study area covering 1987359.57 km² (user_bounding_box).",
+            "magnitude": "110 grid cells"
+          }
+        ],
+        "uncertaintyAndLimitations": [
+          "Annual classification with known confusion between cropland, savanna and shrubland classes.",
+          "No pixel-level quality mask is applied. The QC band is a change-tracking bitfield rather than a confidence score, so masking on it would not express classification reliability.",
+          "Each yearly layer is an independent classification; change products inherit classification noise.",
+          "500 m pixels are coarse for parcel-scale land-cover questions.",
+          "Reduction scale coarsened from 500 m to 1,410 m to keep the 1,987,360 km2 study area inside the 1,000,000-pixel reduction budget.",
+          "Grid-cell values are area means; they smooth sub-cell variability and cannot resolve features finer than the native resolution."
+        ],
+        "followUpSuggestions": [],
+        "maps": [
+          {
+            "id": "spatial-grid-map",
+            "title": "land cover class — bbox -58.8983,-9.8412,-45.9434,2.5909",
+            "description": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+            "dataset": "MODIS/061/MCD12Q1",
+            "datasetDisplayName": "MODIS Land Cover Type Yearly Global 500m (MCD12Q1.061) - IGBP classes",
+            "variable": "LC_Type1",
+            "units": "class",
+            "observationPeriod": "2001-01-01 – 2021-12-31",
+            "spatialResolution": "500 m",
+            "center": [
+              -52.420865,
+              -3.6251100000000003
+            ],
+            "zoom": 9,
+            "bounds": [
+              [
+                -58.89833,
+                -9.84115
+              ],
+              [
+                -45.9434,
+                2.59093
+              ]
+            ],
+            "legend": {
+              "title": "LC_Type1",
+              "min": 2,
+              "max": 17,
+              "unit": "class",
+              "stops": [
+                {
+                  "color": "#2563eb"
+                },
+                {
+                  "color": "#16a34a"
+                },
+                {
+                  "color": "#eab308"
+                },
+                {
+                  "color": "#dc2626"
+                }
+              ]
+            },
+            "layers": [
+              {
+                "id": "analysis-grid",
+                "name": "Analysis Grid Cells",
+                "type": "choropleth",
+                "visible": true,
+                "opacity": 0.72,
+                "url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/analysis_grid.geojson",
+                "property": "mean",
+                "colorScale": [
+                  "#2563eb",
+                  "#16a34a",
+                  "#eab308",
+                  "#dc2626"
+                ]
+              },
+              {
+                "id": "study-area-boundary",
+                "name": "Study Area Boundary",
+                "type": "boundary",
+                "visible": true,
+                "opacity": 0.9,
+                "url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/study_area.geojson"
+              }
+            ]
+          }
+        ],
+        "charts": [],
+        "staticMaps": [
+          {
+            "filename": "map_study_area.png",
+            "type": "map",
+            "description": "Locator map of the study area boundary and analysis grid for bbox -58.8983,-9.8412,-45.9434,2.5909.",
+            "size_bytes": 63588,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/map_study_area.png",
+            "metadata": {
+              "region": "bbox -58.8983,-9.8412,-45.9434,2.5909",
+              "grid_cells": 110
+            }
+          },
+          {
+            "filename": "map_mean.png",
+            "type": "map",
+            "description": "Map of LC_Type1 (overall) for bbox -58.8983,-9.8412,-45.9434,2.5909, built from the analysis grid.",
+            "size_bytes": 55266,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/map_mean.png",
+            "metadata": {
+              "snapshot": "overall",
+              "units": "class",
+              "min": 2,
+              "max": 17
+            }
+          },
+          {
+            "filename": "map_last_year.png",
+            "type": "map",
+            "description": "Map of LC_Type1 (period_end) for bbox -58.8983,-9.8412,-45.9434,2.5909, built from the analysis grid.",
+            "size_bytes": 54562,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/map_last_year.png",
+            "metadata": {
+              "snapshot": "period_end",
+              "units": "class",
+              "min": 2,
+              "max": 17
+            }
+          }
+        ],
+        "staticCharts": [],
+        "downloads": {
+          "csv": [
+            {
+              "filename": "original_pixel_sample.csv",
+              "type": "csv",
+              "description": "Original pixel sample (no valid pixels were sampled).",
+              "size_bytes": 27,
+              "data_class": "original",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/original_pixel_sample.csv",
+              "metadata": {
+                "rows": 1,
+                "columns": [
+                  "note"
+                ]
+              }
+            },
+            {
+              "filename": "derived_pixel_sample.csv",
+              "type": "csv",
+              "description": "Derived pixel sample (no valid pixels).",
+              "size_bytes": 27,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/derived_pixel_sample.csv",
+              "metadata": {
+                "rows": 1,
+                "columns": [
+                  "note"
+                ]
+              }
+            },
+            {
+              "filename": "timeseries.csv",
+              "type": "csv",
+              "description": "Complete area-mean time series at every observation timestamp. The value column is the area mean of valid, quality-filtered pixels at the dataset's native resolution.",
+              "size_bytes": 3126,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/timeseries.csv",
+              "metadata": {
+                "rows": 21,
+                "complete": true
+              }
+            },
+            {
+              "filename": "grid_statistics.csv",
+              "type": "csv",
+              "description": "Per-grid-cell statistics: one row per cell per snapshot (period_start, period_end, overall). Values are area means of valid pixels at the dataset's native resolution.",
+              "size_bytes": 65636,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/grid_statistics.csv",
+              "metadata": {
+                "cell_value": "area mean",
+                "snapshots": [
+                  "overall",
+                  "period_end",
+                  "period_start"
+                ]
+              }
+            },
+            {
+              "filename": "class_composition.csv",
+              "type": "csv",
+              "description": "Class composition of the study area from valid pixel counts.",
+              "size_bytes": 1306,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/class_composition.csv",
+              "metadata": {
+                "rows": 15,
+                "columns": [
+                  "class_value",
+                  "label",
+                  "pixel_count",
+                  "percent",
+                  "area_km2",
+                  "band",
+                  "dataset",
+                  "dataset_id"
+                ]
+              }
+            },
+            {
+              "filename": "class_change.csv",
+              "type": "csv",
+              "description": "Land-cover transitions between the first and last year of the record.",
+              "size_bytes": 1249,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/class_change.csv",
+              "metadata": {
+                "rows": 25,
+                "columns": [
+                  "from_class",
+                  "from_label",
+                  "to_class",
+                  "to_label",
+                  "pixels",
+                  "percent_of_area"
+                ]
+              }
+            }
+          ],
+          "geotiff": [
+            {
+              "filename": "raster_composite.tif",
+              "type": "geotiff",
+              "description": "Georeferenced GeoTIFF of LC_Type1 (MODIS Land Cover Type Yearly Global 500m (MCD12Q1.061) - IGBP classes) for bbox -58.8983,-9.8412,-45.9434,2.5909: per-pixel mean over 2001-01-01 to 2021-12-31 at the native 500 m resolution. This is a derived composite, not a single original acquisition.",
+              "size_bytes": 3249963,
+              "data_class": "derived",
+              "media_type": "image/tiff",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/raster_composite.tif",
+              "metadata": {
+                "dataset_id": "MODIS/061/MCD12Q1",
+                "band": "LC_Type1",
+                "units": "class",
+                "scale_factor": 1,
+                "offset": 0,
+                "native_resolution_m": 500,
+                "crs": "EPSG:4326",
+                "temporal_statistic": "mean",
+                "period": "2001-01-01..2021-12-31",
+                "complete": true,
+                "georeferenced": true,
+                "derivation": "Per-pixel mean of the quality-masked LC_Type1 observations between 2001-01-01 and 2021-12-31. Pixel values are already converted to class using scale=1.0 and offset=0.0; the source DNs are not stored in this raster.",
+                "resolution_preserved": true,
+                "clipped_to_study_area": true,
+                "width": 2886,
+                "height": 2769,
+                "transform": [
+                  0.004491576420597608,
+                  0,
+                  -58.902533179717025,
+                  0,
+                  -0.004491576420597608,
+                  2.5916395946848194
+                ],
+                "bounds": [
+                  -58.902533179717025,
+                  -9.845535513949956,
+                  -45.93984362987233,
+                  2.5916395946848194
+                ],
+                "pixel_size_native": [
+                  0.004491576420597608,
+                  0.004491576420597608
+                ],
+                "dtype": "float32",
+                "nodata": null,
+                "nodata_is_nan": true
+              }
+            }
+          ],
+          "geojson": [
+            {
+              "filename": "analysis_grid.geojson",
+              "type": "geojson",
+              "description": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+              "size_bytes": 97187,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/analysis_grid.geojson",
+              "metadata": {}
+            },
+            {
+              "filename": "study_area.geojson",
+              "type": "geojson",
+              "description": "Study-area boundary used for bbox -58.8983,-9.8412,-45.9434,2.5909 (user_bounding_box).",
+              "size_bytes": 906,
+              "data_class": "original",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/study_area.geojson",
+              "metadata": {}
+            }
+          ],
+          "json": [
+            {
+              "filename": "analysis_statistics.json",
+              "type": "json",
+              "description": "All deterministic analytical results for this analysis, as computed by the engine.",
+              "size_bytes": 13210,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/analysis_statistics.json",
+              "metadata": {}
+            }
+          ]
+        },
+        "artifactManifestUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/manifest.json",
+        "artifactManifest": {
+          "counts": {
+            "total": 16,
+            "original": 2,
+            "derived": 14
+          },
+          "files": [
+            {
+              "filename": "analysis_grid.geojson",
+              "type": "geojson",
+              "description": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+              "size_bytes": 97187,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/analysis_grid.geojson",
+              "metadata": {}
+            },
+            {
+              "filename": "analysis_result.json",
+              "type": "json",
+              "description": "Complete machine-readable analysis result including all statistics and artifact references.",
+              "size_bytes": 39261,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/analysis_result.json",
+              "metadata": {}
+            },
+            {
+              "filename": "analysis_statistics.json",
+              "type": "json",
+              "description": "All deterministic analytical results for this analysis, as computed by the engine.",
+              "size_bytes": 13210,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/analysis_statistics.json",
+              "metadata": {}
+            },
+            {
+              "filename": "class_change.csv",
+              "type": "csv",
+              "description": "Land-cover transitions between the first and last year of the record.",
+              "size_bytes": 1249,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/class_change.csv",
+              "metadata": {
+                "rows": 25,
+                "columns": [
+                  "from_class",
+                  "from_label",
+                  "to_class",
+                  "to_label",
+                  "pixels",
+                  "percent_of_area"
+                ]
+              }
+            },
+            {
+              "filename": "class_composition.csv",
+              "type": "csv",
+              "description": "Class composition of the study area from valid pixel counts.",
+              "size_bytes": 1306,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/class_composition.csv",
+              "metadata": {
+                "rows": 15,
+                "columns": [
+                  "class_value",
+                  "label",
+                  "pixel_count",
+                  "percent",
+                  "area_km2",
+                  "band",
+                  "dataset",
+                  "dataset_id"
+                ]
+              }
+            },
+            {
+              "filename": "derived_pixel_sample.csv",
+              "type": "csv",
+              "description": "Derived pixel sample (no valid pixels).",
+              "size_bytes": 27,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/derived_pixel_sample.csv",
+              "metadata": {
+                "rows": 1,
+                "columns": [
+                  "note"
+                ]
+              }
+            },
+            {
+              "filename": "final_answer.json",
+              "type": "json",
+              "description": "Final structured analysis result, including the grounded answer and artifact references.",
+              "size_bytes": 46935,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/final_answer.json",
+              "metadata": {}
+            },
+            {
+              "filename": "grid_statistics.csv",
+              "type": "csv",
+              "description": "Per-grid-cell statistics: one row per cell per snapshot (period_start, period_end, overall). Values are area means of valid pixels at the dataset's native resolution.",
+              "size_bytes": 65636,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/grid_statistics.csv",
+              "metadata": {
+                "cell_value": "area mean",
+                "snapshots": [
+                  "overall",
+                  "period_end",
+                  "period_start"
+                ]
+              }
+            },
+            {
+              "filename": "manifest.json",
+              "type": "json",
+              "description": "Complete artifact manifest for this analysis.",
+              "size_bytes": 9330,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/manifest.json",
+              "metadata": {}
+            },
+            {
+              "filename": "map_last_year.png",
+              "type": "map",
+              "description": "Map of LC_Type1 (period_end) for bbox -58.8983,-9.8412,-45.9434,2.5909, built from the analysis grid.",
+              "size_bytes": 54562,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/map_last_year.png",
+              "metadata": {
+                "snapshot": "period_end",
+                "units": "class",
+                "min": 2,
+                "max": 17
+              }
+            },
+            {
+              "filename": "map_mean.png",
+              "type": "map",
+              "description": "Map of LC_Type1 (overall) for bbox -58.8983,-9.8412,-45.9434,2.5909, built from the analysis grid.",
+              "size_bytes": 55266,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/map_mean.png",
+              "metadata": {
+                "snapshot": "overall",
+                "units": "class",
+                "min": 2,
+                "max": 17
+              }
+            },
+            {
+              "filename": "map_study_area.png",
+              "type": "map",
+              "description": "Locator map of the study area boundary and analysis grid for bbox -58.8983,-9.8412,-45.9434,2.5909.",
+              "size_bytes": 63588,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/map_study_area.png",
+              "metadata": {
+                "region": "bbox -58.8983,-9.8412,-45.9434,2.5909",
+                "grid_cells": 110
+              }
+            },
+            {
+              "filename": "original_pixel_sample.csv",
+              "type": "csv",
+              "description": "Original pixel sample (no valid pixels were sampled).",
+              "size_bytes": 27,
+              "data_class": "original",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/original_pixel_sample.csv",
+              "metadata": {
+                "rows": 1,
+                "columns": [
+                  "note"
+                ]
+              }
+            },
+            {
+              "filename": "raster_composite.tif",
+              "type": "geotiff",
+              "description": "Georeferenced GeoTIFF of LC_Type1 (MODIS Land Cover Type Yearly Global 500m (MCD12Q1.061) - IGBP classes) for bbox -58.8983,-9.8412,-45.9434,2.5909: per-pixel mean over 2001-01-01 to 2021-12-31 at the native 500 m resolution. This is a derived composite, not a single original acquisition.",
+              "size_bytes": 3249963,
+              "data_class": "derived",
+              "media_type": "image/tiff",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/raster_composite.tif",
+              "metadata": {
+                "dataset_id": "MODIS/061/MCD12Q1",
+                "band": "LC_Type1",
+                "units": "class",
+                "scale_factor": 1,
+                "offset": 0,
+                "native_resolution_m": 500,
+                "crs": "EPSG:4326",
+                "temporal_statistic": "mean",
+                "period": "2001-01-01..2021-12-31",
+                "complete": true,
+                "georeferenced": true,
+                "derivation": "Per-pixel mean of the quality-masked LC_Type1 observations between 2001-01-01 and 2021-12-31. Pixel values are already converted to class using scale=1.0 and offset=0.0; the source DNs are not stored in this raster.",
+                "resolution_preserved": true,
+                "clipped_to_study_area": true,
+                "width": 2886,
+                "height": 2769,
+                "transform": [
+                  0.004491576420597608,
+                  0,
+                  -58.902533179717025,
+                  0,
+                  -0.004491576420597608,
+                  2.5916395946848194
+                ],
+                "bounds": [
+                  -58.902533179717025,
+                  -9.845535513949956,
+                  -45.93984362987233,
+                  2.5916395946848194
+                ],
+                "pixel_size_native": [
+                  0.004491576420597608,
+                  0.004491576420597608
+                ],
+                "dtype": "float32",
+                "nodata": null,
+                "nodata_is_nan": true
+              }
+            },
+            {
+              "filename": "study_area.geojson",
+              "type": "geojson",
+              "description": "Study-area boundary used for bbox -58.8983,-9.8412,-45.9434,2.5909 (user_bounding_box).",
+              "size_bytes": 906,
+              "data_class": "original",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/study_area.geojson",
+              "metadata": {}
+            },
+            {
+              "filename": "timeseries.csv",
+              "type": "csv",
+              "description": "Complete area-mean time series at every observation timestamp. The value column is the area mean of valid, quality-filtered pixels at the dataset's native resolution.",
+              "size_bytes": 3126,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/timeseries.csv",
+              "metadata": {
+                "rows": 21,
+                "complete": true
+              }
+            }
+          ],
+          "generated_at": "2026-12-19T02:15:25+00:00"
+        },
+        "sourceDatasets": [
+          {
+            "id": "modis_landcover",
+            "datasetKey": "modis_landcover",
+            "name": "MODIS Land Cover Type Yearly Global 500m (MCD12Q1.061) - IGBP classes",
+            "displayName": "MODIS Land Cover Type Yearly Global 500m (MCD12Q1.061) - IGBP classes",
+            "identifier": "MODIS/061/MCD12Q1",
+            "band": "LC_Type1",
+            "units": "class",
+            "provider": "NASA LP DAAC / USGS",
+            "citation": "Friedl, M., Sulla-Menashe, D. (2019). MCD12Q1 MODIS/Terra+Aqua Land Cover Type Yearly L3 Global 500m SIN Grid V061. NASA EOSDIS LP DAAC.",
+            "description": "Friedl, M., Sulla-Menashe, D. (2019). MCD12Q1 MODIS/Terra+Aqua Land Cover Type Yearly L3 Global 500m SIN Grid V061. NASA EOSDIS LP DAAC.",
+            "dateRange": "2001-01-01 – 2021-12-31",
+            "spatialResolution": "500 m",
+            "nativeResolutionM": 500,
+            "temporalResolution": "annual",
+            "accessedVia": "Google Earth Engine",
+            "provenance": "earth_engine"
+          }
+        ],
+        "tables": [],
+        "artifacts": [
+          {
+            "filename": "original_pixel_sample.csv",
+            "label": "Original pixel sample (no valid pixels were sampled).",
+            "description": "Original pixel sample (no valid pixels were sampled).",
+            "category": "source",
+            "dataClass": "original",
+            "group": "csv",
+            "format": "csv",
+            "sizeBytes": 27,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/original_pixel_sample.csv",
+            "metadata": {
+              "rows": 1,
+              "columns": [
+                "note"
+              ]
+            }
+          },
+          {
+            "filename": "derived_pixel_sample.csv",
+            "label": "Derived pixel sample (no valid pixels).",
+            "description": "Derived pixel sample (no valid pixels).",
+            "category": "derived",
+            "dataClass": "derived",
+            "group": "csv",
+            "format": "csv",
+            "sizeBytes": 27,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/derived_pixel_sample.csv",
+            "metadata": {
+              "rows": 1,
+              "columns": [
+                "note"
+              ]
+            }
+          },
+          {
+            "filename": "timeseries.csv",
+            "label": "Complete area-mean time series at every observation timestamp. The value column is the area mean of valid, quality-filtered pixels at the dataset's native resolution.",
+            "description": "Complete area-mean time series at every observation timestamp. The value column is the area mean of valid, quality-filtered pixels at the dataset's native resolution.",
+            "category": "derived",
+            "dataClass": "derived",
+            "group": "csv",
+            "format": "csv",
+            "sizeBytes": 3126,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/timeseries.csv",
+            "metadata": {
+              "rows": 21,
+              "complete": true
+            }
+          },
+          {
+            "filename": "grid_statistics.csv",
+            "label": "Per-grid-cell statistics: one row per cell per snapshot (period_start, period_end, overall). Values are area means of valid pixels at the dataset's native resolution.",
+            "description": "Per-grid-cell statistics: one row per cell per snapshot (period_start, period_end, overall). Values are area means of valid pixels at the dataset's native resolution.",
+            "category": "derived",
+            "dataClass": "derived",
+            "group": "csv",
+            "format": "csv",
+            "sizeBytes": 65636,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/grid_statistics.csv",
+            "metadata": {
+              "cell_value": "area mean",
+              "snapshots": [
+                "overall",
+                "period_end",
+                "period_start"
+              ]
+            }
+          },
+          {
+            "filename": "class_composition.csv",
+            "label": "Class composition of the study area from valid pixel counts.",
+            "description": "Class composition of the study area from valid pixel counts.",
+            "category": "derived",
+            "dataClass": "derived",
+            "group": "csv",
+            "format": "csv",
+            "sizeBytes": 1306,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/class_composition.csv",
+            "metadata": {
+              "rows": 15,
+              "columns": [
+                "class_value",
+                "label",
+                "pixel_count",
+                "percent",
+                "area_km2",
+                "band",
+                "dataset",
+                "dataset_id"
+              ]
+            }
+          },
+          {
+            "filename": "class_change.csv",
+            "label": "Land-cover transitions between the first and last year of the record.",
+            "description": "Land-cover transitions between the first and last year of the record.",
+            "category": "derived",
+            "dataClass": "derived",
+            "group": "csv",
+            "format": "csv",
+            "sizeBytes": 1249,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/class_change.csv",
+            "metadata": {
+              "rows": 25,
+              "columns": [
+                "from_class",
+                "from_label",
+                "to_class",
+                "to_label",
+                "pixels",
+                "percent_of_area"
+              ]
+            }
+          },
+          {
+            "filename": "raster_composite.tif",
+            "label": "Georeferenced GeoTIFF of LC_Type1 (MODIS Land Cover Type Yearly Global 500m (MCD12Q1.061) - IGBP classes) for bbox -58.8983,-9.8412,-45.9434,2.5909: per-pixel mean over 2001-01-01 to 2021-12-31 at the native 500 m resolution. This is a derived composite, not a single original acquisition.",
+            "description": "Georeferenced GeoTIFF of LC_Type1 (MODIS Land Cover Type Yearly Global 500m (MCD12Q1.061) - IGBP classes) for bbox -58.8983,-9.8412,-45.9434,2.5909: per-pixel mean over 2001-01-01 to 2021-12-31 at the native 500 m resolution. This is a derived composite, not a single original acquisition.",
+            "category": "spatial",
+            "dataClass": "derived",
+            "group": "geotiff",
+            "format": "geotiff",
+            "sizeBytes": 3249963,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/raster_composite.tif",
+            "metadata": {
+              "dataset_id": "MODIS/061/MCD12Q1",
+              "band": "LC_Type1",
+              "units": "class",
+              "scale_factor": 1,
+              "offset": 0,
+              "native_resolution_m": 500,
+              "crs": "EPSG:4326",
+              "temporal_statistic": "mean",
+              "period": "2001-01-01..2021-12-31",
+              "complete": true,
+              "georeferenced": true,
+              "derivation": "Per-pixel mean of the quality-masked LC_Type1 observations between 2001-01-01 and 2021-12-31. Pixel values are already converted to class using scale=1.0 and offset=0.0; the source DNs are not stored in this raster.",
+              "resolution_preserved": true,
+              "clipped_to_study_area": true,
+              "width": 2886,
+              "height": 2769,
+              "transform": [
+                0.004491576420597608,
+                0,
+                -58.902533179717025,
+                0,
+                -0.004491576420597608,
+                2.5916395946848194
+              ],
+              "bounds": [
+                -58.902533179717025,
+                -9.845535513949956,
+                -45.93984362987233,
+                2.5916395946848194
+              ],
+              "pixel_size_native": [
+                0.004491576420597608,
+                0.004491576420597608
+              ],
+              "dtype": "float32",
+              "nodata": null,
+              "nodata_is_nan": true
+            }
+          },
+          {
+            "filename": "analysis_grid.geojson",
+            "label": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+            "description": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+            "category": "spatial",
+            "dataClass": "derived",
+            "group": "geojson",
+            "format": "geojson",
+            "sizeBytes": 97187,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/analysis_grid.geojson",
+            "metadata": {}
+          },
+          {
+            "filename": "study_area.geojson",
+            "label": "Study-area boundary used for bbox -58.8983,-9.8412,-45.9434,2.5909 (user_bounding_box).",
+            "description": "Study-area boundary used for bbox -58.8983,-9.8412,-45.9434,2.5909 (user_bounding_box).",
+            "category": "source",
+            "dataClass": "original",
+            "group": "geojson",
+            "format": "geojson",
+            "sizeBytes": 906,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/study_area.geojson",
+            "metadata": {}
+          },
+          {
+            "filename": "analysis_statistics.json",
+            "label": "All deterministic analytical results for this analysis, as computed by the engine.",
+            "description": "All deterministic analytical results for this analysis, as computed by the engine.",
+            "category": "derived",
+            "dataClass": "derived",
+            "group": "json",
+            "format": "json",
+            "sizeBytes": 13210,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/analysis_statistics.json",
+            "metadata": {}
+          }
+        ],
+        "methodology": {
+          "datasetsSelected": [
+            {
+              "name": "MODIS Land Cover Type Yearly Global 500m (MCD12Q1.061) - IGBP classes",
+              "displayName": "MODIS Land Cover Type Yearly Global 500m (MCD12Q1.061) - IGBP classes",
+              "identifier": "MODIS/061/MCD12Q1",
+              "rationale": "Rule-based planner: the variable was identified from explicit terminology in the question, and the dataset was chosen from the registry preference list for that variable.",
+              "coverage": "2001-01-01 – 2021-12-31",
+              "resolution": "500 m"
+            }
+          ],
+          "variablesAnalysed": [
+            {
+              "name": "land cover class",
+              "symbol": "LC_Type1",
+              "unit": "class",
+              "description": "IGBP land cover classification."
+            }
+          ],
+          "processingSteps": [
+            {
+              "title": "Dataset selection from the verified registry (no LLM invention of dataset IDs or bands)."
+            },
+            {
+              "title": "Study-area resolution through administrative boundaries or user geometry."
+            },
+            {
+              "title": "Retrieval with dataset-specific quality masking at native resolution."
+            },
+            {
+              "title": "Preservation of source digital numbers alongside documented conversions."
+            },
+            {
+              "title": "Deterministic statistics, trend tests and spatial analysis in Python."
+            },
+            {
+              "title": "Map and chart rendering from the same computed results."
+            },
+            {
+              "title": "Language-model interpretation restricted to the computed numbers."
+            }
+          ],
+          "statisticalMethods": [
+            {
+              "name": "Quality Filtering (moderate)",
+              "explanation": "This product exposes no quality band in the Lumens registry."
+            },
+            {
+              "name": "Spatial Grid Aggregation",
+              "explanation": "area mean of valid pixels at the dataset's native resolution"
+            }
+          ],
+          "calculations": [
+            {
+              "formula": "none (categorical)",
+              "description": "Categorical IGBP classes, stored as integers 1-17."
+            }
+          ],
+          "assumptions": [],
+          "limitations": [
+            "Annual classification with known confusion between cropland, savanna and shrubland classes.",
+            "No pixel-level quality mask is applied. The QC band is a change-tracking bitfield rather than a confidence score, so masking on it would not express classification reliability.",
+            "Each yearly layer is an independent classification; change products inherit classification noise.",
+            "500 m pixels are coarse for parcel-scale land-cover questions.",
+            "Reduction scale coarsened from 500 m to 1,410 m to keep the 1,987,360 km2 study area inside the 1,000,000-pixel reduction budget.",
+            "Grid-cell values are area means; they smooth sub-cell variability and cannot resolve features finer than the native resolution."
+          ],
+          "rawSections": [
+            {
+              "key": "pipeline",
+              "title": "Execution Pipeline",
+              "content": [
+                "1. Dataset selection from the verified registry (no LLM invention of dataset IDs or bands).",
+                "2. Study-area resolution through administrative boundaries or user geometry.",
+                "3. Retrieval with dataset-specific quality masking at native resolution.",
+                "4. Preservation of source digital numbers alongside documented conversions.",
+                "5. Deterministic statistics, trend tests and spatial analysis in Python.",
+                "6. Map and chart rendering from the same computed results.",
+                "7. Language-model interpretation restricted to the computed numbers."
+              ]
+            },
+            {
+              "key": "dataset",
+              "title": "Dataset Specification",
+              "content": {
+                "key": "modis_landcover",
+                "ee_dataset_id": "MODIS/061/MCD12Q1",
+                "name": "MODIS Land Cover Type Yearly Global 500m (MCD12Q1.061) - IGBP classes",
+                "provider": "NASA LP DAAC / USGS",
+                "citation": "Friedl, M., Sulla-Menashe, D. (2019). MCD12Q1 MODIS/Terra+Aqua Land Cover Type Yearly L3 Global 500m SIN Grid V061. NASA EOSDIS LP DAAC.",
+                "band": "LC_Type1",
+                "band_description": "IGBP land cover classification.",
+                "native_resolution_m": 500,
+                "temporal_resolution": "annual"
+              }
+            },
+            {
+              "key": "conversion",
+              "title": "Unit & Scale Conversion",
+              "content": {
+                "raw_units": "class",
+                "scale_factor": 1,
+                "offset": 0,
+                "formula": "none (categorical)",
+                "note": "Categorical IGBP classes, stored as integers 1-17.",
+                "applied": "Applied once in the engine before any statistic, and recorded with every derived value."
+              }
+            },
+            {
+              "key": "quality_control",
+              "title": "Quality Control & Filtering",
+              "content": {
+                "strictness": "moderate",
+                "applied": false,
+                "rules": [],
+                "note": "This product exposes no quality band in the Lumens registry."
+              }
+            },
+            {
+              "key": "spatial_processing",
+              "title": "Spatial Processing & Grid",
+              "content": {
+                "study_area": "bbox -58.8983,-9.8412,-45.9434,2.5909",
+                "boundary_source": "user_bounding_box",
+                "region_area_km2": 1987359.57,
+                "grid_cells": 110,
+                "grid_cells_with_data": 110,
+                "cell_values": "area mean of valid pixels at the dataset's native resolution",
+                "resampling": "none inside a cell; cells are aggregation units, not resampled rasters",
+                "resolution_preserved": true
+              }
+            },
+            {
+              "key": "temporal_processing",
+              "title": "Temporal Aggregation",
+              "content": {
+                "requested_period": [
+                  "2001-01-01",
+                  "2021-12-31"
+                ],
+                "used_period": [
+                  "2001-01-01",
+                  "2021-12-31"
+                ],
+                "timestamps_used": 21,
+                "aggregation": "area mean per timestamp, then requested statistics",
+                "gap_handling": "missing timestamps are excluded, never interpolated or filled"
+              }
+            },
+            {
+              "key": "statistics",
+              "title": "Descriptive Statistics",
+              "content": {
+                "descriptive": "count, mean, median, standard deviation, min, max, percentiles, IQR",
+                "confidence_interval": "95% interval of the mean using the normal approximation"
+              }
+            },
+            {
+              "key": "trend",
+              "title": "Trend Analysis",
+              "content": {
+                "method": null,
+                "mann_kendall": "two-sided test with tie and lag-1 autocorrelation correction",
+                "seasonal_adjustment": "not applied; the record is annual or static-cadence",
+                "sens_slope": "median of pairwise slopes, per step and per year",
+                "linear_trend": "ordinary least squares against decimal year, reported for interpretability",
+                "change_point": "Pettitt test when at least 6 observations exist"
+              }
+            },
+            {
+              "key": "visualisation",
+              "title": "Visualisation & Cartography",
+              "content": {
+                "outputs": [
+                  "maps",
+                  "statistics"
+                ],
+                "map_basis": "the analysis grid computed by the engine, not a separate visualisation pipeline",
+                "chart_basis": "the same series and statistics returned in this payload"
+              }
+            },
+            {
+              "key": "comparison_regions",
+              "title": "Comparison Regions",
+              "content": 0
+            },
+            {
+              "key": "provenance",
+              "title": "Data Provenance",
+              "content": "earth_engine"
+            },
+            {
+              "key": "synthetic_data",
+              "title": "Synthetic Data Notice",
+              "content": false
+            },
+            {
+              "key": "interpretation",
+              "title": "Interpretation & Grounding",
+              "content": {
+                "source": "deterministic",
+                "methodology_summary": "MODIS Land Cover Type Yearly Global 500m (MCD12Q1.061) - IGBP classes (MODIS/061/MCD12Q1) band LC_Type1 was retrieved from Google Earth Engine for bbox -58.8983,-9.8412,-45.9434,2.5909 between 2001-01-01 and 2021-12-31. The product's documented scale factor (1.0) and offset (0.0) were applied once, before any statistic, and the source digital numbers were preserved alongside the converted values. Quality filtering used moderate rules (none). Spatial statistics are area means over a regular grid at the product's native resolution; no resampling, interpolation or gap filling was applied. Trends use Mann-Kendall with a tie and autocorrelation correction, Sen's slope, and an ordinary least squares slope for interpretation.",
+                "grounding_check": {
+                  "numbers_checked": 26,
+                  "unverified_numbers": [],
+                  "grounded": true,
+                  "allowed_display_offsets": [
+                    0
+                  ],
+                  "note": "Each number in the answer must equal a computed value, or a correct rounding of one at the precision stated in the answer, allowing only the documented display conversions. Values that merely happen to be close are reported as unverified."
+                },
+                "llm_used": false
+              }
+            }
+          ]
+        },
+        "statistics": {
+          "descriptive": {
+            "units": "class",
+            "dataset": "modis_landcover",
+            "band": "LC_Type1",
+            "temporal": {
+              "description": "Statistics over the area-mean time series (one value per observation timestamp).",
+              "count": 21,
+              "mean": 5.4163,
+              "median": 5.4443,
+              "std": 0.1344,
+              "min": 5.1808,
+              "max": 5.5651,
+              "range": 0.3843,
+              "p05": 5.1872,
+              "p25": 5.3154,
+              "p75": 5.5429,
+              "p95": 5.5646,
+              "iqr": 0.2275,
+              "skewness": -0.5331,
+              "standard_error": 0.0293,
+              "mean_ci95": [
+                5.3588,
+                5.4737
+              ],
+              "first_timestamp": "2001",
+              "last_timestamp": "2021",
+              "timestamps": 21,
+              "total_pixels_observed": 21009513
+            },
+            "spatial": {
+              "description": "Statistics over the analysis grid: one mean value per grid cell for the overall period.",
+              "grid_cells_reported": 110,
+              "count": 110,
+              "mean": 5.4114,
+              "median": 3.7791,
+              "std": 4.1137,
+              "min": 2,
+              "max": 17,
+              "range": 15,
+              "p05": 2.0003,
+              "p25": 2.2746,
+              "p75": 7.0193,
+              "p95": 16.3928,
+              "iqr": 4.7447,
+              "skewness": 1.4883,
+              "standard_error": 0.3922,
+              "mean_ci95": [
+                4.6426,
+                6.1802
+              ],
+              "cell_size_km": 134.283,
+              "coverage": {
+                "grid_cells_total": 110,
+                "grid_cells_with_valid_data": 110,
+                "fraction_with_valid_data": 1,
+                "note": "Grid cells without valid data (cloud, quality flags, outside the product footprint) are excluded from statistics rather than filled."
+              }
+            }
+          },
+          "trend": {
+            "available": false,
+            "not_requested": true,
+            "reason": "The analysis plan did not request 'trend' for this question."
+          },
+          "change": {
+            "available": false,
+            "not_requested": true,
+            "reason": "The analysis plan did not request 'change_detection' for this question."
+          },
+          "anomaly": {
+            "available": false,
+            "not_requested": true,
+            "reason": "The analysis plan did not request 'anomaly' for this question."
+          },
+          "ranking": {
+            "available": false,
+            "not_requested": true,
+            "reason": "The analysis plan did not request 'zonal_ranking' for this question."
+          },
+          "hotspot": {
+            "available": false,
+            "not_requested": true,
+            "reason": "The analysis plan did not request 'hotspot_ranking' for this question."
+          },
+          "distribution": {
+            "available": false,
+            "not_requested": true,
+            "reason": "The analysis plan did not request 'distribution' for this question."
+          },
+          "monthly_climatology": [],
+          "annual_aggregation": [],
+          "monthly_precipitation_totals": [],
+          "class_composition": {
+            "available": true,
+            "band": "LC_Type1",
+            "classes": [
+              {
+                "class_value": 2,
+                "label": "Evergreen broadleaf forest",
+                "colour": "#086a10",
+                "pixel_count": 2440643,
+                "percent": 61.016,
+                "area_km2": 610160.75
+              },
+              {
+                "class_value": 9,
+                "label": "Savanna",
+                "colour": "#fbff13",
+                "pixel_count": 610364,
+                "percent": 15.259,
+                "area_km2": 152591
+              },
+              {
+                "class_value": 17,
+                "label": "Water body",
+                "colour": "#1c0dff",
+                "pixel_count": 408683,
+                "percent": 10.217,
+                "area_km2": 102170.75
+              },
+              {
+                "class_value": 10,
+                "label": "Grassland",
+                "colour": "#b6ff05",
+                "pixel_count": 250659,
+                "percent": 6.267,
+                "area_km2": 62664.75
+              },
+              {
+                "class_value": 8,
+                "label": "Woody savanna",
+                "colour": "#dade48",
+                "pixel_count": 223839,
+                "percent": 5.596,
+                "area_km2": 55959.75
+              },
+              {
+                "class_value": 11,
+                "label": "Permanent wetland",
+                "colour": "#27ff87",
+                "pixel_count": 51575,
+                "percent": 1.289,
+                "area_km2": 12893.75
+              },
+              {
+                "class_value": 12,
+                "label": "Cropland",
+                "colour": "#c24f44",
+                "pixel_count": 9109,
+                "percent": 0.228,
+                "area_km2": 2277.25
+              },
+              {
+                "class_value": 4,
+                "label": "Deciduous broadleaf forest",
+                "colour": "#78d203",
+                "pixel_count": 1944,
+                "percent": 0.049,
+                "area_km2": 486
+              },
+              {
+                "class_value": 13,
+                "label": "Urban and built-up",
+                "colour": "#a5a5a5",
+                "pixel_count": 1711,
+                "percent": 0.043,
+                "area_km2": 427.75
+              },
+              {
+                "class_value": 5,
+                "label": "Mixed forest",
+                "colour": "#009900",
+                "pixel_count": 1056,
+                "percent": 0.026,
+                "area_km2": 264
+              },
+              {
+                "class_value": 6,
+                "label": "Closed shrubland",
+                "colour": "#c6b044",
+                "pixel_count": 222,
+                "percent": 0.006,
+                "area_km2": 55.5
+              },
+              {
+                "class_value": 16,
+                "label": "Barren or sparsely vegetated",
+                "colour": "#f9ffa4",
+                "pixel_count": 163,
+                "percent": 0.004,
+                "area_km2": 40.75
+              },
+              {
+                "class_value": 14,
+                "label": "Cropland / natural vegetation mosaic",
+                "colour": "#ff6a4d",
+                "pixel_count": 8,
+                "percent": 0,
+                "area_km2": 2
+              },
+              {
+                "class_value": 7,
+                "label": "Open shrubland",
+                "colour": "#dcd159",
+                "pixel_count": 5,
+                "percent": 0,
+                "area_km2": 1.25
+              },
+              {
+                "class_value": 1,
+                "label": "Evergreen needleleaf forest",
+                "colour": "#05450a",
+                "pixel_count": 1,
+                "percent": 0,
+                "area_km2": 0.25
+              }
+            ],
+            "total_pixels": 3999982,
+            "pixel_area_m2": 250000,
+            "class_table": {
+              "1": {
+                "label": "Evergreen needleleaf forest",
+                "colour": "#05450a"
+              },
+              "2": {
+                "label": "Evergreen broadleaf forest",
+                "colour": "#086a10"
+              },
+              "3": {
+                "label": "Deciduous needleleaf forest",
+                "colour": "#54a708"
+              },
+              "4": {
+                "label": "Deciduous broadleaf forest",
+                "colour": "#78d203"
+              },
+              "5": {
+                "label": "Mixed forest",
+                "colour": "#009900"
+              },
+              "6": {
+                "label": "Closed shrubland",
+                "colour": "#c6b044"
+              },
+              "7": {
+                "label": "Open shrubland",
+                "colour": "#dcd159"
+              },
+              "8": {
+                "label": "Woody savanna",
+                "colour": "#dade48"
+              },
+              "9": {
+                "label": "Savanna",
+                "colour": "#fbff13"
+              },
+              "10": {
+                "label": "Grassland",
+                "colour": "#b6ff05"
+              },
+              "11": {
+                "label": "Permanent wetland",
+                "colour": "#27ff87"
+              },
+              "12": {
+                "label": "Cropland",
+                "colour": "#c24f44"
+              },
+              "13": {
+                "label": "Urban and built-up",
+                "colour": "#a5a5a5"
+              },
+              "14": {
+                "label": "Cropland / natural vegetation mosaic",
+                "colour": "#ff6a4d"
+              },
+              "15": {
+                "label": "Snow and ice",
+                "colour": "#69fff8"
+              },
+              "16": {
+                "label": "Barren or sparsely vegetated",
+                "colour": "#f9ffa4"
+              },
+              "17": {
+                "label": "Water body",
+                "colour": "#1c0dff"
+              }
+            },
+            "water_summary": null,
+            "note": "Shares are pixel counts, so each pixel contributes one observation regardless of the class mix inside it. This is not an area-weighted sub-pixel estimate."
+          },
+          "class_change": {
+            "available": true,
+            "band": "LC_Type1",
+            "start_year": 2001,
+            "end_year": 2021,
+            "pixels_compared": 3999980,
+            "pixels_stable": 3352166,
+            "pixels_changed": 647814,
+            "percent_changed": 16.195,
+            "transitions": [
+              {
+                "from_class": 2,
+                "from_label": "Evergreen broadleaf forest",
+                "to_class": 8,
+                "to_label": "Woody savanna",
+                "pixels": 118770,
+                "percent_of_area": 2.969
+              },
+              {
+                "from_class": 2,
+                "from_label": "Evergreen broadleaf forest",
+                "to_class": 9,
+                "to_label": "Savanna",
+                "pixels": 100974,
+                "percent_of_area": 2.524
+              },
+              {
+                "from_class": 9,
+                "from_label": "Savanna",
+                "to_class": 10,
+                "to_label": "Grassland",
+                "pixels": 76844,
+                "percent_of_area": 1.921
+              },
+              {
+                "from_class": 10,
+                "from_label": "Grassland",
+                "to_class": 9,
+                "to_label": "Savanna",
+                "pixels": 68775,
+                "percent_of_area": 1.719
+              },
+              {
+                "from_class": 2,
+                "from_label": "Evergreen broadleaf forest",
+                "to_class": 10,
+                "to_label": "Grassland",
+                "pixels": 60010,
+                "percent_of_area": 1.5
+              },
+              {
+                "from_class": 8,
+                "from_label": "Woody savanna",
+                "to_class": 9,
+                "to_label": "Savanna",
+                "pixels": 50839,
+                "percent_of_area": 1.271
+              },
+              {
+                "from_class": 8,
+                "from_label": "Woody savanna",
+                "to_class": 2,
+                "to_label": "Evergreen broadleaf forest",
+                "pixels": 36303,
+                "percent_of_area": 0.908
+              },
+              {
+                "from_class": 9,
+                "from_label": "Savanna",
+                "to_class": 8,
+                "to_label": "Woody savanna",
+                "pixels": 32723,
+                "percent_of_area": 0.818
+              },
+              {
+                "from_class": 9,
+                "from_label": "Savanna",
+                "to_class": 2,
+                "to_label": "Evergreen broadleaf forest",
+                "pixels": 16590,
+                "percent_of_area": 0.415
+              },
+              {
+                "from_class": 11,
+                "from_label": "Permanent wetland",
+                "to_class": 2,
+                "to_label": "Evergreen broadleaf forest",
+                "pixels": 15886,
+                "percent_of_area": 0.397
+              },
+              {
+                "from_class": 8,
+                "from_label": "Woody savanna",
+                "to_class": 10,
+                "to_label": "Grassland",
+                "pixels": 14259,
+                "percent_of_area": 0.356
+              },
+              {
+                "from_class": 10,
+                "from_label": "Grassland",
+                "to_class": 2,
+                "to_label": "Evergreen broadleaf forest",
+                "pixels": 6863,
+                "percent_of_area": 0.172
+              },
+              {
+                "from_class": 10,
+                "from_label": "Grassland",
+                "to_class": 8,
+                "to_label": "Woody savanna",
+                "pixels": 6452,
+                "percent_of_area": 0.161
+              },
+              {
+                "from_class": 11,
+                "from_label": "Permanent wetland",
+                "to_class": 10,
+                "to_label": "Grassland",
+                "pixels": 6148,
+                "percent_of_area": 0.154
+              },
+              {
+                "from_class": 11,
+                "from_label": "Permanent wetland",
+                "to_class": 9,
+                "to_label": "Savanna",
+                "pixels": 4735,
+                "percent_of_area": 0.118
+              },
+              {
+                "from_class": 9,
+                "from_label": "Savanna",
+                "to_class": 12,
+                "to_label": "Cropland",
+                "pixels": 3788,
+                "percent_of_area": 0.095
+              },
+              {
+                "from_class": 4,
+                "from_label": "Deciduous broadleaf forest",
+                "to_class": 9,
+                "to_label": "Savanna",
+                "pixels": 2917,
+                "percent_of_area": 0.073
+              },
+              {
+                "from_class": 11,
+                "from_label": "Permanent wetland",
+                "to_class": 8,
+                "to_label": "Woody savanna",
+                "pixels": 2829,
+                "percent_of_area": 0.071
+              },
+              {
+                "from_class": 10,
+                "from_label": "Grassland",
+                "to_class": 12,
+                "to_label": "Cropland",
+                "pixels": 2289,
+                "percent_of_area": 0.057
+              },
+              {
+                "from_class": 2,
+                "from_label": "Evergreen broadleaf forest",
+                "to_class": 11,
+                "to_label": "Permanent wetland",
+                "pixels": 2237,
+                "percent_of_area": 0.056
+              },
+              {
+                "from_class": 4,
+                "from_label": "Deciduous broadleaf forest",
+                "to_class": 2,
+                "to_label": "Evergreen broadleaf forest",
+                "pixels": 1525,
+                "percent_of_area": 0.038
+              },
+              {
+                "from_class": 5,
+                "from_label": "Mixed forest",
+                "to_class": 9,
+                "to_label": "Savanna",
+                "pixels": 1373,
+                "percent_of_area": 0.034
+              },
+              {
+                "from_class": 5,
+                "from_label": "Mixed forest",
+                "to_class": 2,
+                "to_label": "Evergreen broadleaf forest",
+                "pixels": 1350,
+                "percent_of_area": 0.034
+              },
+              {
+                "from_class": 4,
+                "from_label": "Deciduous broadleaf forest",
+                "to_class": 10,
+                "to_label": "Grassland",
+                "pixels": 1281,
+                "percent_of_area": 0.032
+              },
+              {
+                "from_class": 11,
+                "from_label": "Permanent wetland",
+                "to_class": 17,
+                "to_label": "Water body",
+                "pixels": 1081,
+                "percent_of_area": 0.027
+              }
+            ],
+            "note": "Derived by encoding the first-year class as class*100 + last-year class and counting co-occurring pixels. Classification errors propagate directly into these transitions.",
+            "limitations": [
+              "Each yearly layer is classified independently, so some 'change' is classification noise.",
+              "Pixels absent in either year are excluded, which can bias shares for areas with missing data."
+            ]
+          },
+          "regional_comparison": null,
+          "retrieval": {
+            "dataset_id": "MODIS/061/MCD12Q1",
+            "dataset_key": "modis_landcover",
+            "band": "LC_Type1",
+            "units": "class",
+            "requested_start": "2001-01-01",
+            "requested_end": "2021-12-31",
+            "used_start": "2001-01-01",
+            "used_end": "2021-12-31",
+            "date_notes": [
+              "Reduction scale coarsened from 500 m to 1,410 m to keep the 1,987,360 km2 study area inside the 1,000,000-pixel reduction budget."
+            ],
+            "native_scale_m": 500,
+            "analysis_scale_m": 1409.7374117845825,
+            "tile_scale": 8,
+            "scale_factor": 1,
+            "offset": 0,
+            "value_conversion": "none (categorical)",
+            "quality_level": "moderate",
+            "grid_cells": 110,
+            "region": {
+              "label": "bbox -58.8983,-9.8412,-45.9434,2.5909",
+              "source": "user_bounding_box",
+              "admin_level": null,
+              "admin_name": null,
+              "country": null,
+              "area_km2": 1987359.57,
+              "bounds": {
+                "west": -58.89833,
+                "south": -9.84115,
+                "east": -45.9434,
+                "north": 2.59093
+              },
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -58.89833,
+                      -9.84115
+                    ],
+                    [
+                      -45.9434,
+                      -9.84115
+                    ],
+                    [
+                      -45.9434,
+                      2.59093
+                    ],
+                    [
+                      -58.89833,
+                      2.59093
+                    ],
+                    [
+                      -58.89833,
+                      -9.84115
+                    ]
+                  ]
+                ]
+              },
+              "notes": []
+            },
+            "spatial_resolution_preserved": true,
+            "scenes_available": 21,
+            "scenes_without_valid_pixels": 0,
+            "snapshots": {
+              "overall": {
+                "start": "2001-01-01",
+                "end": "2021-12-31"
+              },
+              "period_start": {
+                "start": "2001-01-01",
+                "end": "2001-12-31"
+              },
+              "period_end": {
+                "start": "2021-01-01",
+                "end": "2021-12-31"
+              }
+            },
+            "per_cell_trend": {
+              "available": false,
+              "reason": "Not applicable to categorical products."
+            },
+            "pixel_sample": {
+              "requested": false,
+              "returned": 0
+            },
+            "attempts": [
+              {
+                "quality_level": "moderate",
+                "timestamps": 21
+              }
+            ],
+            "observations": {
+              "timestamps": 21,
+              "grid_cells_with_data": 110,
+              "sampled_pixels": 0,
+              "missing_timestamps": 0
+            },
+            "quality_detail": {
+              "strictness": "moderate",
+              "applied": false,
+              "rules": [],
+              "note": "This product exposes no quality band in the Lumens registry."
+            },
+            "notes": []
+          }
+        },
+        "trend": {
+          "available": false,
+          "reason": "The analysis plan did not request 'trend' for this question.",
+          "sampleCount": 21
+        },
+        "provenance": "earth_engine",
+        "confidence": 0.75,
+        "grounding": {
+          "numbers_checked": 26,
+          "unverified_numbers": [],
+          "grounded": true,
+          "note": "Each number in the answer must equal a computed value, or a correct rounding of one at the precision stated in the answer, allowing only the documented display conversions. Values that merely happen to be close are reported as unverified."
+        },
+        "studyArea": {
+          "label": "bbox -58.8983,-9.8412,-45.9434,2.5909",
+          "source": "user_bounding_box",
+          "area_km2": 1987359.57,
+          "bounds": {
+            "west": -58.89833,
+            "south": -9.84115,
+            "east": -45.9434,
+            "north": 2.59093
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -58.89833,
+                  -9.84115
+                ],
+                [
+                  -45.9434,
+                  -9.84115
+                ],
+                [
+                  -45.9434,
+                  2.59093
+                ],
+                [
+                  -58.89833,
+                  2.59093
+                ],
+                [
+                  -58.89833,
+                  -9.84115
+                ]
+              ]
+            ]
+          }
+        },
+        "completedAt": "2026-12-19T02:15:25+00:00",
+        "agentIterations": 9,
+        "toolLog": [
+          {
+            "step": 1,
+            "tool": "resolve_region",
+            "parameters": {
+              "label": "bbox -58.8983,-9.8412,-45.9434,2.5909",
+              "source": "user_bounding_box",
+              "area_km2": 1987359.57
+            },
+            "ok": true
+          },
+          {
+            "step": 2,
+            "tool": "get_dataset_metadata",
+            "parameters": {
+              "dataset_key": "modis_landcover"
+            },
+            "ok": true,
+            "detail": "MODIS Land Cover Type Yearly Global 500m (MCD12Q1.061) - IGBP classes (MODIS/061/MCD12Q1), band LC_Type1"
+          },
+          {
+            "step": 3,
+            "tool": "retrieve_dataset",
+            "parameters": {
+              "dataset_key": "modis_landcover",
+              "band": "LC_Type1",
+              "start_date": "2001-01-01",
+              "end_date": "2021-12-31",
+              "quality_level": "moderate",
+              "grid_cells": 110
+            },
+            "ok": true,
+            "detail": "21 valid timestamps retrieved"
+          },
+          {
+            "step": 4,
+            "tool": "calculate_statistics",
+            "parameters": {
+              "operation": "statistics"
+            },
+            "ok": true
+          },
+          {
+            "step": 5,
+            "tool": "get_results",
+            "parameters": {
+              "operation": "class_composition"
+            },
+            "ok": true
+          },
+          {
+            "step": 6,
+            "tool": "generate_map",
+            "parameters": {
+              "filename": "map_study_area.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 7,
+            "tool": "generate_map",
+            "parameters": {
+              "filename": "map_mean.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 8,
+            "tool": "generate_map",
+            "parameters": {
+              "filename": "map_last_year.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 9,
+            "tool": "get_results",
+            "parameters": {
+              "sections": [
+                "class_change",
+                "class_composition"
+              ]
+            },
+            "ok": true
+          }
+        ]
+      }
+    }
+  ],
+  "archiveManifest": {
+    "includedFiles": [
+      "datasets/csv/class_change.csv",
+      "datasets/csv/class_composition.csv",
+      "datasets/csv/derived_pixel_sample.csv",
+      "datasets/csv/grid_statistics.csv",
+      "datasets/csv/original_pixel_sample.csv",
+      "datasets/csv/timeseries.csv",
+      "datasets/geojson/analysis_grid.geojson",
+      "datasets/geojson/study_area.geojson",
+      "datasets/geotiff/raster_composite.tif",
+      "datasets/json/analysis_result.json",
+      "datasets/json/analysis_statistics.json",
+      "datasets/json/final_answer.json",
+      "datasets/json/manifest.json",
+      "datasets/manifest.json",
+      "land-cover-transitions-and-fire-risk-hotspots-in-par-brazil-between-2001-and-202-research-report.pdf",
+      "maps/map_last_year.png",
+      "maps/map_mean.png",
+      "maps/map_study_area.png"
+    ],
+    "unavailableRemoteFiles": []
+  }
+}

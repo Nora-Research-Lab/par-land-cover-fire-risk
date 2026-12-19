@@ -1,0 +1,264 @@
+{
+  "ready": true,
+  "files": [
+    {
+      "filename": "analysis_grid.geojson",
+      "type": "geojson",
+      "description": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+      "size_bytes": 97187,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/analysis_grid.geojson",
+      "metadata": {}
+    },
+    {
+      "filename": "analysis_result.json",
+      "type": "json",
+      "description": "Complete machine-readable analysis result including all statistics and artifact references.",
+      "size_bytes": 39261,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/analysis_result.json",
+      "metadata": {}
+    },
+    {
+      "filename": "analysis_statistics.json",
+      "type": "json",
+      "description": "All deterministic analytical results for this analysis, as computed by the engine.",
+      "size_bytes": 13210,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/analysis_statistics.json",
+      "metadata": {}
+    },
+    {
+      "filename": "class_change.csv",
+      "type": "csv",
+      "description": "Land-cover transitions between the first and last year of the record.",
+      "size_bytes": 1249,
+      "data_class": "derived",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/class_change.csv",
+      "metadata": {
+        "rows": 25,
+        "columns": [
+          "from_class",
+          "from_label",
+          "to_class",
+          "to_label",
+          "pixels",
+          "percent_of_area"
+        ]
+      }
+    },
+    {
+      "filename": "class_composition.csv",
+      "type": "csv",
+      "description": "Class composition of the study area from valid pixel counts.",
+      "size_bytes": 1306,
+      "data_class": "derived",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/class_composition.csv",
+      "metadata": {
+        "rows": 15,
+        "columns": [
+          "class_value",
+          "label",
+          "pixel_count",
+          "percent",
+          "area_km2",
+          "band",
+          "dataset",
+          "dataset_id"
+        ]
+      }
+    },
+    {
+      "filename": "derived_pixel_sample.csv",
+      "type": "csv",
+      "description": "Derived pixel sample (no valid pixels).",
+      "size_bytes": 27,
+      "data_class": "derived",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/derived_pixel_sample.csv",
+      "metadata": {
+        "rows": 1,
+        "columns": [
+          "note"
+        ]
+      }
+    },
+    {
+      "filename": "final_answer.json",
+      "type": "json",
+      "description": "Final structured analysis result, including the grounded answer and artifact references.",
+      "size_bytes": 46935,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/final_answer.json",
+      "metadata": {}
+    },
+    {
+      "filename": "grid_statistics.csv",
+      "type": "csv",
+      "description": "Per-grid-cell statistics: one row per cell per snapshot (period_start, period_end, overall). Values are area means of valid pixels at the dataset's native resolution.",
+      "size_bytes": 65636,
+      "data_class": "derived",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/grid_statistics.csv",
+      "metadata": {
+        "cell_value": "area mean",
+        "snapshots": [
+          "overall",
+          "period_end",
+          "period_start"
+        ]
+      }
+    },
+    {
+      "filename": "manifest.json",
+      "type": "json",
+      "description": "Complete artifact manifest for this analysis.",
+      "size_bytes": 8921,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/manifest.json",
+      "metadata": {}
+    },
+    {
+      "filename": "map_last_year.png",
+      "type": "map",
+      "description": "Map of LC_Type1 (period_end) for bbox -58.8983,-9.8412,-45.9434,2.5909, built from the analysis grid.",
+      "size_bytes": 54562,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/map_last_year.png",
+      "metadata": {
+        "snapshot": "period_end",
+        "units": "class",
+        "min": 2,
+        "max": 17
+      }
+    },
+    {
+      "filename": "map_mean.png",
+      "type": "map",
+      "description": "Map of LC_Type1 (overall) for bbox -58.8983,-9.8412,-45.9434,2.5909, built from the analysis grid.",
+      "size_bytes": 55266,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/map_mean.png",
+      "metadata": {
+        "snapshot": "overall",
+        "units": "class",
+        "min": 2,
+        "max": 17
+      }
+    },
+    {
+      "filename": "map_study_area.png",
+      "type": "map",
+      "description": "Locator map of the study area boundary and analysis grid for bbox -58.8983,-9.8412,-45.9434,2.5909.",
+      "size_bytes": 63588,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/map_study_area.png",
+      "metadata": {
+        "region": "bbox -58.8983,-9.8412,-45.9434,2.5909",
+        "grid_cells": 110
+      }
+    },
+    {
+      "filename": "original_pixel_sample.csv",
+      "type": "csv",
+      "description": "Original pixel sample (no valid pixels were sampled).",
+      "size_bytes": 27,
+      "data_class": "original",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/original_pixel_sample.csv",
+      "metadata": {
+        "rows": 1,
+        "columns": [
+          "note"
+        ]
+      }
+    },
+    {
+      "filename": "raster_composite.tif",
+      "type": "geotiff",
+      "description": "Georeferenced GeoTIFF of LC_Type1 (MODIS Land Cover Type Yearly Global 500m (MCD12Q1.061) - IGBP classes) for bbox -58.8983,-9.8412,-45.9434,2.5909: per-pixel mean over 2001-01-01 to 2021-12-31 at the native 500 m resolution. This is a derived composite, not a single original acquisition.",
+      "size_bytes": 3249963,
+      "data_class": "derived",
+      "media_type": "image/tiff",
+      "download_url": "/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/raster_composite.tif",
+      "metadata": {
+        "dataset_id": "MODIS/061/MCD12Q1",
+        "band": "LC_Type1",
+        "units": "class",
+        "scale_factor": 1,
+        "offset": 0,
+        "native_resolution_m": 500,
+        "crs": "EPSG:4326",
+        "temporal_statistic": "mean",
+        "period": "2001-01-01..2021-12-31",
+        "complete": true,
+        "georeferenced": true,
+        "derivation": "Per-pixel mean of the quality-masked LC_Type1 observations between 2001-01-01 and 2021-12-31. Pixel values are already converted to class using scale=1.0 and offset=0.0; the source DNs are not stored in this raster.",
+        "resolution_preserved": true,
+        "clipped_to_study_area": true,
+        "width": 2886,
+        "height": 2769,
+        "transform": [
+          0.004491576420597608,
+          0,
+          -58.902533179717025,
+          0,
+          -0.004491576420597608,
+          2.5916395946848194
+        ],
+        "bounds": [
+          -58.902533179717025,
+          -9.845535513949956,
+          -45.93984362987233,
+          2.5916395946848194
+        ],
+        "pixel_size_native": [
+          0.004491576420597608,
+          0.004491576420597608
+        ],
+        "dtype": "float32",
+        "nodata": null,
+        "nodata_is_nan": true
+      }
+    },
+    {
+      "filename": "study_area.geojson",
+      "type": "geojson",
+      "description": "Study-area boundary used for bbox -58.8983,-9.8412,-45.9434,2.5909 (user_bounding_box).",
+      "size_bytes": 906,
+      "data_class": "original",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/study_area.geojson",
+      "metadata": {}
+    },
+    {
+      "filename": "timeseries.csv",
+      "type": "csv",
+      "description": "Complete area-mean time series at every observation timestamp. The value column is the area mean of valid, quality-filtered pixels at the dataset's native resolution.",
+      "size_bytes": 3126,
+      "data_class": "derived",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/2870a1a4999142a482ed1d7a222ef856/artifacts/timeseries.csv",
+      "metadata": {
+        "rows": 21,
+        "complete": true
+      }
+    }
+  ],
+  "counts": {
+    "total": 16,
+    "original": 2,
+    "derived": 14
+  },
+  "generated_at": "2026-12-19T02:15:25+00:00"
+}

@@ -1,0 +1,16 @@
+class_value,label,pixel_count,percent,area_km2,band,dataset,dataset_id
+2,Evergreen broadleaf forest,2440643,61.016,610160.75,LC_Type1,modis_landcover,MODIS/061/MCD12Q1
+9,Savanna,610364,15.259,152591.0,LC_Type1,modis_landcover,MODIS/061/MCD12Q1
+17,Water body,408683,10.217,102170.75,LC_Type1,modis_landcover,MODIS/061/MCD12Q1
+10,Grassland,250659,6.267,62664.75,LC_Type1,modis_landcover,MODIS/061/MCD12Q1
+8,Woody savanna,223839,5.596,55959.75,LC_Type1,modis_landcover,MODIS/061/MCD12Q1
+11,Permanent wetland,51575,1.289,12893.75,LC_Type1,modis_landcover,MODIS/061/MCD12Q1
+12,Cropland,9109,0.228,2277.25,LC_Type1,modis_landcover,MODIS/061/MCD12Q1
+4,Deciduous broadleaf forest,1944,0.049,486.0,LC_Type1,modis_landcover,MODIS/061/MCD12Q1
+13,Urban and built-up,1711,0.043,427.75,LC_Type1,modis_landcover,MODIS/061/MCD12Q1
+5,Mixed forest,1056,0.026,264.0,LC_Type1,modis_landcover,MODIS/061/MCD12Q1
+6,Closed shrubland,222,0.006,55.5,LC_Type1,modis_landcover,MODIS/061/MCD12Q1
+16,Barren or sparsely vegetated,163,0.004,40.75,LC_Type1,modis_landcover,MODIS/061/MCD12Q1
+14,Cropland / natural vegetation mosaic,8,0.0,2.0,LC_Type1,modis_landcover,MODIS/061/MCD12Q1
+7,Open shrubland,5,0.0,1.25,LC_Type1,modis_landcover,MODIS/061/MCD12Q1
+1,Evergreen needleleaf forest,1,0.0,0.25,LC_Type1,modis_landcover,MODIS/061/MCD12Q1

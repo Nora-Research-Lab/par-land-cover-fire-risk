@@ -1,0 +1,22 @@
+timestamp,value,pixel_count,stddev,min,max,units,band,dataset,dataset_id,reducer,observation_scope
+2001,5.187226292128977,1000453,4.990237883557289,1.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2002,5.180781691914879,1000453,4.9843441371898605,1.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2003,5.203525399305339,1000453,4.982795385888393,1.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2004,5.2342284072003835,1000453,4.984282111355537,1.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2005,5.278763138054428,1000453,4.986483666595991,1.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2006,5.315417187588841,1000453,4.986535426968804,1.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2007,5.35755270123975,1000453,4.986906043894038,1.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2008,5.397353192090976,1000453,4.988149946655065,1.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2009,5.415291258578492,1000453,4.9861254436718365,1.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2010,5.439053671464462,1000453,4.986271649981544,1.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2011,5.444304044373159,1000453,4.984456870648369,2.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2012,5.467188195931363,1000453,4.985790256337323,1.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2013,5.478974083292563,1000453,4.98266576818936,1.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2014,5.485233573991291,1000453,4.983188325661056,1.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2015,5.511400363366177,1000453,4.988470119775497,1.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2016,5.549299427539326,1000453,4.990705546779734,2.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2017,5.542913929242497,1000453,4.9955935902923505,1.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2018,5.564620918825181,1000453,4.999690880490064,2.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2019,5.558995607691367,1000453,5.000719122800249,2.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2020,5.5650866887715695,1000453,5.001921224879513,2.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region
+2021,5.564478105236778,1000453,5.000705788450454,2.0,17.0,class,LC_Type1,modis_landcover,MODIS/061/MCD12Q1,mean,area mean over the study region

@@ -1,0 +1,48 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "bbox -58.8983,-9.8412,-45.9434,2.5909",
+        "source": "user_bounding_box",
+        "admin_level": null,
+        "country": null,
+        "area_km2": 1987359.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -58.89833,
+              -9.84115
+            ],
+            [
+              -45.9434,
+              -9.84115
+            ],
+            [
+              -45.9434,
+              2.59093
+            ],
+            [
+              -58.89833,
+              2.59093
+            ],
+            [
+              -58.89833,
+              -9.84115
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  }
+}

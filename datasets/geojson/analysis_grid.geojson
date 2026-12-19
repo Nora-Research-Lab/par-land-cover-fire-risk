@@ -1,0 +1,4745 @@
+{
+  "type": "FeatureCollection",
+  "name": "lumens_analysis_grid",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c000",
+        "mean": 2.691,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.9554,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -9.219546,
+        "longitude": -58.30947
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -58.89833,
+              -9.84115
+            ],
+            [
+              -57.720609,
+              -9.84115
+            ],
+            [
+              -57.720609,
+              -8.597942
+            ],
+            [
+              -58.89833,
+              -8.597942
+            ],
+            [
+              -58.89833,
+              -9.84115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c001",
+        "mean": 3.4153,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 2.5473,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -9.219546,
+        "longitude": -57.131749
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -57.720609,
+              -9.84115
+            ],
+            [
+              -56.542888,
+              -9.84115
+            ],
+            [
+              -56.542888,
+              -8.597942
+            ],
+            [
+              -57.720609,
+              -8.597942
+            ],
+            [
+              -57.720609,
+              -9.84115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c002",
+        "mean": 3.2465,
+        "min": 2.0,
+        "max": 11.0,
+        "stddev": 2.5966,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -9.219546,
+        "longitude": -55.954028
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -56.542888,
+              -9.84115
+            ],
+            [
+              -55.365167,
+              -9.84115
+            ],
+            [
+              -55.365167,
+              -8.597942
+            ],
+            [
+              -56.542888,
+              -8.597942
+            ],
+            [
+              -56.542888,
+              -9.84115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c003",
+        "mean": 3.8304,
+        "min": 2.0,
+        "max": 10.8571,
+        "stddev": 2.7351,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -9.219546,
+        "longitude": -54.776307
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -55.365167,
+              -9.84115
+            ],
+            [
+              -54.187446,
+              -9.84115
+            ],
+            [
+              -54.187446,
+              -8.597942
+            ],
+            [
+              -55.365167,
+              -8.597942
+            ],
+            [
+              -55.365167,
+              -9.84115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c004",
+        "mean": 2.0952,
+        "min": 2.0,
+        "max": 10.1905,
+        "stddev": 0.7912,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -9.219546,
+        "longitude": -53.598586
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -54.187446,
+              -9.84115
+            ],
+            [
+              -53.009725,
+              -9.84115
+            ],
+            [
+              -53.009725,
+              -8.597942
+            ],
+            [
+              -54.187446,
+              -8.597942
+            ],
+            [
+              -54.187446,
+              -9.84115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c005",
+        "mean": 2.7035,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.9989,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -9.219546,
+        "longitude": -52.420865
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -53.009725,
+              -9.84115
+            ],
+            [
+              -51.832005,
+              -9.84115
+            ],
+            [
+              -51.832005,
+              -8.597942
+            ],
+            [
+              -53.009725,
+              -8.597942
+            ],
+            [
+              -53.009725,
+              -9.84115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c006",
+        "mean": 6.0907,
+        "min": 2.0,
+        "max": 10.619,
+        "stddev": 2.9631,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -9.219546,
+        "longitude": -51.243144
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.832005,
+              -9.84115
+            ],
+            [
+              -50.654284,
+              -9.84115
+            ],
+            [
+              -50.654284,
+              -8.597942
+            ],
+            [
+              -51.832005,
+              -8.597942
+            ],
+            [
+              -51.832005,
+              -9.84115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c007",
+        "mean": 7.4459,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 2.8045,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -9.219546,
+        "longitude": -50.065423
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -50.654284,
+              -9.84115
+            ],
+            [
+              -49.476563,
+              -9.84115
+            ],
+            [
+              -49.476563,
+              -8.597942
+            ],
+            [
+              -50.654284,
+              -8.597942
+            ],
+            [
+              -50.654284,
+              -9.84115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c008",
+        "mean": 9.0204,
+        "min": 2.0,
+        "max": 16.619,
+        "stddev": 1.1549,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -9.219546,
+        "longitude": -48.887702
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.476563,
+              -9.84115
+            ],
+            [
+              -48.298842,
+              -9.84115
+            ],
+            [
+              -48.298842,
+              -8.597942
+            ],
+            [
+              -49.476563,
+              -8.597942
+            ],
+            [
+              -49.476563,
+              -9.84115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c009",
+        "mean": 9.1764,
+        "min": 2.0,
+        "max": 12.0,
+        "stddev": 0.8069,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -9.219546,
+        "longitude": -47.709981
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -48.298842,
+              -9.84115
+            ],
+            [
+              -47.121121,
+              -9.84115
+            ],
+            [
+              -47.121121,
+              -8.597942
+            ],
+            [
+              -48.298842,
+              -8.597942
+            ],
+            [
+              -48.298842,
+              -9.84115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c010",
+        "mean": 9.646,
+        "min": 2.0,
+        "max": 12.0952,
+        "stddev": 0.8271,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -9.219546,
+        "longitude": -46.53226
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -47.121121,
+              -9.84115
+            ],
+            [
+              -45.9434,
+              -9.84115
+            ],
+            [
+              -45.9434,
+              -8.597942
+            ],
+            [
+              -47.121121,
+              -8.597942
+            ],
+            [
+              -47.121121,
+              -9.84115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c000",
+        "mean": 2.1135,
+        "min": 1.9524,
+        "max": 17.0,
+        "stddev": 1.0066,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -7.976338,
+        "longitude": -58.30947
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -58.89833,
+              -8.597942
+            ],
+            [
+              -57.720609,
+              -8.597942
+            ],
+            [
+              -57.720609,
+              -7.354734
+            ],
+            [
+              -58.89833,
+              -7.354734
+            ],
+            [
+              -58.89833,
+              -8.597942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c001",
+        "mean": 2.2203,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.0783,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -7.976338,
+        "longitude": -57.131749
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -57.720609,
+              -8.597942
+            ],
+            [
+              -56.542888,
+              -8.597942
+            ],
+            [
+              -56.542888,
+              -7.354734
+            ],
+            [
+              -57.720609,
+              -7.354734
+            ],
+            [
+              -57.720609,
+              -8.597942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c002",
+        "mean": 2.3694,
+        "min": 2.0,
+        "max": 10.0,
+        "stddev": 1.3256,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -7.976338,
+        "longitude": -55.954028
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -56.542888,
+              -8.597942
+            ],
+            [
+              -55.365167,
+              -8.597942
+            ],
+            [
+              -55.365167,
+              -7.354734
+            ],
+            [
+              -56.542888,
+              -7.354734
+            ],
+            [
+              -56.542888,
+              -8.597942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c003",
+        "mean": 2.8347,
+        "min": 2.0,
+        "max": 10.0,
+        "stddev": 1.9648,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -7.976338,
+        "longitude": -54.776307
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -55.365167,
+              -8.597942
+            ],
+            [
+              -54.187446,
+              -8.597942
+            ],
+            [
+              -54.187446,
+              -7.354734
+            ],
+            [
+              -55.365167,
+              -7.354734
+            ],
+            [
+              -55.365167,
+              -8.597942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c004",
+        "mean": 2.0,
+        "min": 2.0,
+        "max": 2.0,
+        "stddev": 0.0,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -7.976338,
+        "longitude": -53.598586
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -54.187446,
+              -8.597942
+            ],
+            [
+              -53.009725,
+              -8.597942
+            ],
+            [
+              -53.009725,
+              -7.354734
+            ],
+            [
+              -54.187446,
+              -7.354734
+            ],
+            [
+              -54.187446,
+              -8.597942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c005",
+        "mean": 2.2504,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.3888,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -7.976338,
+        "longitude": -52.420865
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -53.009725,
+              -8.597942
+            ],
+            [
+              -51.832005,
+              -8.597942
+            ],
+            [
+              -51.832005,
+              -7.354734
+            ],
+            [
+              -53.009725,
+              -7.354734
+            ],
+            [
+              -53.009725,
+              -8.597942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c006",
+        "mean": 3.9485,
+        "min": 2.0,
+        "max": 10.0,
+        "stddev": 2.9186,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -7.976338,
+        "longitude": -51.243144
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.832005,
+              -8.597942
+            ],
+            [
+              -50.654284,
+              -8.597942
+            ],
+            [
+              -50.654284,
+              -7.354734
+            ],
+            [
+              -51.832005,
+              -7.354734
+            ],
+            [
+              -51.832005,
+              -8.597942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c007",
+        "mean": 8.3721,
+        "min": 2.0,
+        "max": 13.0,
+        "stddev": 1.9486,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -7.976338,
+        "longitude": -50.065423
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -50.654284,
+              -8.597942
+            ],
+            [
+              -49.476563,
+              -8.597942
+            ],
+            [
+              -49.476563,
+              -7.354734
+            ],
+            [
+              -50.654284,
+              -7.354734
+            ],
+            [
+              -50.654284,
+              -8.597942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c008",
+        "mean": 8.9652,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.5351,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -7.976338,
+        "longitude": -48.887702
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.476563,
+              -8.597942
+            ],
+            [
+              -48.298842,
+              -8.597942
+            ],
+            [
+              -48.298842,
+              -7.354734
+            ],
+            [
+              -49.476563,
+              -7.354734
+            ],
+            [
+              -49.476563,
+              -8.597942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c009",
+        "mean": 9.2099,
+        "min": 2.0,
+        "max": 12.4286,
+        "stddev": 0.6266,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -7.976338,
+        "longitude": -47.709981
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -48.298842,
+              -8.597942
+            ],
+            [
+              -47.121121,
+              -8.597942
+            ],
+            [
+              -47.121121,
+              -7.354734
+            ],
+            [
+              -48.298842,
+              -7.354734
+            ],
+            [
+              -48.298842,
+              -8.597942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c010",
+        "mean": 9.2854,
+        "min": 2.0,
+        "max": 13.0,
+        "stddev": 1.0307,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -7.976338,
+        "longitude": -46.53226
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -47.121121,
+              -8.597942
+            ],
+            [
+              -45.9434,
+              -8.597942
+            ],
+            [
+              -45.9434,
+              -7.354734
+            ],
+            [
+              -47.121121,
+              -7.354734
+            ],
+            [
+              -47.121121,
+              -8.597942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c000",
+        "mean": 2.4862,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 2.2649,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -6.73313,
+        "longitude": -58.30947
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -58.89833,
+              -7.354734
+            ],
+            [
+              -57.720609,
+              -7.354734
+            ],
+            [
+              -57.720609,
+              -6.111526
+            ],
+            [
+              -58.89833,
+              -6.111526
+            ],
+            [
+              -58.89833,
+              -7.354734
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c001",
+        "mean": 2.3504,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.5295,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -6.73313,
+        "longitude": -57.131749
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -57.720609,
+              -7.354734
+            ],
+            [
+              -56.542888,
+              -7.354734
+            ],
+            [
+              -56.542888,
+              -6.111526
+            ],
+            [
+              -57.720609,
+              -6.111526
+            ],
+            [
+              -57.720609,
+              -7.354734
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c002",
+        "mean": 2.6155,
+        "min": 2.0,
+        "max": 10.1429,
+        "stddev": 1.7577,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -6.73313,
+        "longitude": -55.954028
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -56.542888,
+              -7.354734
+            ],
+            [
+              -55.365167,
+              -7.354734
+            ],
+            [
+              -55.365167,
+              -6.111526
+            ],
+            [
+              -56.542888,
+              -6.111526
+            ],
+            [
+              -56.542888,
+              -7.354734
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c003",
+        "mean": 2.4952,
+        "min": 2.0,
+        "max": 10.0,
+        "stddev": 1.4318,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -6.73313,
+        "longitude": -54.776307
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -55.365167,
+              -7.354734
+            ],
+            [
+              -54.187446,
+              -7.354734
+            ],
+            [
+              -54.187446,
+              -6.111526
+            ],
+            [
+              -55.365167,
+              -6.111526
+            ],
+            [
+              -55.365167,
+              -7.354734
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c004",
+        "mean": 2.2753,
+        "min": 2.0,
+        "max": 10.0,
+        "stddev": 1.135,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -6.73313,
+        "longitude": -53.598586
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -54.187446,
+              -7.354734
+            ],
+            [
+              -53.009725,
+              -7.354734
+            ],
+            [
+              -53.009725,
+              -6.111526
+            ],
+            [
+              -54.187446,
+              -6.111526
+            ],
+            [
+              -54.187446,
+              -7.354734
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c005",
+        "mean": 4.189,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 2.8762,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -6.73313,
+        "longitude": -52.420865
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -53.009725,
+              -7.354734
+            ],
+            [
+              -51.832005,
+              -7.354734
+            ],
+            [
+              -51.832005,
+              -6.111526
+            ],
+            [
+              -53.009725,
+              -6.111526
+            ],
+            [
+              -53.009725,
+              -7.354734
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c006",
+        "mean": 5.1385,
+        "min": 2.0,
+        "max": 13.0,
+        "stddev": 3.2964,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -6.73313,
+        "longitude": -51.243144
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.832005,
+              -7.354734
+            ],
+            [
+              -50.654284,
+              -7.354734
+            ],
+            [
+              -50.654284,
+              -6.111526
+            ],
+            [
+              -51.832005,
+              -6.111526
+            ],
+            [
+              -51.832005,
+              -7.354734
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c007",
+        "mean": 7.1141,
+        "min": 2.0,
+        "max": 13.0,
+        "stddev": 2.9812,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -6.73313,
+        "longitude": -50.065423
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -50.654284,
+              -7.354734
+            ],
+            [
+              -49.476563,
+              -7.354734
+            ],
+            [
+              -49.476563,
+              -6.111526
+            ],
+            [
+              -50.654284,
+              -6.111526
+            ],
+            [
+              -50.654284,
+              -7.354734
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c008",
+        "mean": 8.4328,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 2.0318,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -6.73313,
+        "longitude": -48.887702
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.476563,
+              -7.354734
+            ],
+            [
+              -48.298842,
+              -7.354734
+            ],
+            [
+              -48.298842,
+              -6.111526
+            ],
+            [
+              -49.476563,
+              -6.111526
+            ],
+            [
+              -49.476563,
+              -7.354734
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c009",
+        "mean": 8.919,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.3537,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -6.73313,
+        "longitude": -47.709981
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -48.298842,
+              -7.354734
+            ],
+            [
+              -47.121121,
+              -7.354734
+            ],
+            [
+              -47.121121,
+              -6.111526
+            ],
+            [
+              -48.298842,
+              -6.111526
+            ],
+            [
+              -48.298842,
+              -7.354734
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c010",
+        "mean": 9.0036,
+        "min": 2.0,
+        "max": 13.0,
+        "stddev": 0.7409,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -6.73313,
+        "longitude": -46.53226
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -47.121121,
+              -7.354734
+            ],
+            [
+              -45.9434,
+              -7.354734
+            ],
+            [
+              -45.9434,
+              -6.111526
+            ],
+            [
+              -47.121121,
+              -6.111526
+            ],
+            [
+              -47.121121,
+              -7.354734
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c000",
+        "mean": 2.0026,
+        "min": 2.0,
+        "max": 5.0476,
+        "stddev": 0.087,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -5.489922,
+        "longitude": -58.30947
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -58.89833,
+              -6.111526
+            ],
+            [
+              -57.720609,
+              -6.111526
+            ],
+            [
+              -57.720609,
+              -4.868318
+            ],
+            [
+              -58.89833,
+              -4.868318
+            ],
+            [
+              -58.89833,
+              -6.111526
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c001",
+        "mean": 2.5015,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 2.5571,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -5.489922,
+        "longitude": -57.131749
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -57.720609,
+              -6.111526
+            ],
+            [
+              -56.542888,
+              -6.111526
+            ],
+            [
+              -56.542888,
+              -4.868318
+            ],
+            [
+              -57.720609,
+              -4.868318
+            ],
+            [
+              -57.720609,
+              -6.111526
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c002",
+        "mean": 2.1375,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 0.8598,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -5.489922,
+        "longitude": -55.954028
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -56.542888,
+              -6.111526
+            ],
+            [
+              -55.365167,
+              -6.111526
+            ],
+            [
+              -55.365167,
+              -4.868318
+            ],
+            [
+              -56.542888,
+              -4.868318
+            ],
+            [
+              -56.542888,
+              -6.111526
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c003",
+        "mean": 2.0028,
+        "min": 2.0,
+        "max": 4.1429,
+        "stddev": 0.0547,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -5.489922,
+        "longitude": -54.776307
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -55.365167,
+              -6.111526
+            ],
+            [
+              -54.187446,
+              -6.111526
+            ],
+            [
+              -54.187446,
+              -4.868318
+            ],
+            [
+              -55.365167,
+              -4.868318
+            ],
+            [
+              -55.365167,
+              -6.111526
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c004",
+        "mean": 2.1534,
+        "min": 2.0,
+        "max": 10.0,
+        "stddev": 0.8303,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -5.489922,
+        "longitude": -53.598586
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -54.187446,
+              -6.111526
+            ],
+            [
+              -53.009725,
+              -6.111526
+            ],
+            [
+              -53.009725,
+              -4.868318
+            ],
+            [
+              -54.187446,
+              -4.868318
+            ],
+            [
+              -54.187446,
+              -6.111526
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c005",
+        "mean": 2.4057,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.6267,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -5.489922,
+        "longitude": -52.420865
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -53.009725,
+              -6.111526
+            ],
+            [
+              -51.832005,
+              -6.111526
+            ],
+            [
+              -51.832005,
+              -4.868318
+            ],
+            [
+              -53.009725,
+              -4.868318
+            ],
+            [
+              -53.009725,
+              -6.111526
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c006",
+        "mean": 3.2985,
+        "min": 2.0,
+        "max": 10.0,
+        "stddev": 2.209,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -5.489922,
+        "longitude": -51.243144
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.832005,
+              -6.111526
+            ],
+            [
+              -50.654284,
+              -6.111526
+            ],
+            [
+              -50.654284,
+              -4.868318
+            ],
+            [
+              -51.832005,
+              -4.868318
+            ],
+            [
+              -51.832005,
+              -6.111526
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c007",
+        "mean": 5.8116,
+        "min": 2.0,
+        "max": 13.0,
+        "stddev": 2.9441,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -5.489922,
+        "longitude": -50.065423
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -50.654284,
+              -6.111526
+            ],
+            [
+              -49.476563,
+              -6.111526
+            ],
+            [
+              -49.476563,
+              -4.868318
+            ],
+            [
+              -50.654284,
+              -4.868318
+            ],
+            [
+              -50.654284,
+              -6.111526
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c008",
+        "mean": 8.2123,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 2.4544,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -5.489922,
+        "longitude": -48.887702
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.476563,
+              -6.111526
+            ],
+            [
+              -48.298842,
+              -6.111526
+            ],
+            [
+              -48.298842,
+              -4.868318
+            ],
+            [
+              -49.476563,
+              -4.868318
+            ],
+            [
+              -49.476563,
+              -6.111526
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c009",
+        "mean": 8.5736,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.6329,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -5.489922,
+        "longitude": -47.709981
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -48.298842,
+              -6.111526
+            ],
+            [
+              -47.121121,
+              -6.111526
+            ],
+            [
+              -47.121121,
+              -4.868318
+            ],
+            [
+              -48.298842,
+              -4.868318
+            ],
+            [
+              -48.298842,
+              -6.111526
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c010",
+        "mean": 7.0164,
+        "min": 2.0,
+        "max": 10.0,
+        "stddev": 2.7856,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -5.489922,
+        "longitude": -46.53226
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -47.121121,
+              -6.111526
+            ],
+            [
+              -45.9434,
+              -6.111526
+            ],
+            [
+              -45.9434,
+              -4.868318
+            ],
+            [
+              -47.121121,
+              -4.868318
+            ],
+            [
+              -47.121121,
+              -6.111526
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c000",
+        "mean": 2.2564,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.8392,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -4.246714,
+        "longitude": -58.30947
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -58.89833,
+              -4.868318
+            ],
+            [
+              -57.720609,
+              -4.868318
+            ],
+            [
+              -57.720609,
+              -3.62511
+            ],
+            [
+              -58.89833,
+              -3.62511
+            ],
+            [
+              -58.89833,
+              -4.868318
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c001",
+        "mean": 2.2917,
+        "min": 1.9524,
+        "max": 17.0,
+        "stddev": 2.0333,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -4.246714,
+        "longitude": -57.131749
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -57.720609,
+              -4.868318
+            ],
+            [
+              -56.542888,
+              -4.868318
+            ],
+            [
+              -56.542888,
+              -3.62511
+            ],
+            [
+              -57.720609,
+              -3.62511
+            ],
+            [
+              -57.720609,
+              -4.868318
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c002",
+        "mean": 3.5726,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 3.2067,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -4.246714,
+        "longitude": -55.954028
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -56.542888,
+              -4.868318
+            ],
+            [
+              -55.365167,
+              -4.868318
+            ],
+            [
+              -55.365167,
+              -3.62511
+            ],
+            [
+              -56.542888,
+              -3.62511
+            ],
+            [
+              -56.542888,
+              -4.868318
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c003",
+        "mean": 2.5645,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.6194,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -4.246714,
+        "longitude": -54.776307
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -55.365167,
+              -4.868318
+            ],
+            [
+              -54.187446,
+              -4.868318
+            ],
+            [
+              -54.187446,
+              -3.62511
+            ],
+            [
+              -55.365167,
+              -3.62511
+            ],
+            [
+              -55.365167,
+              -4.868318
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c004",
+        "mean": 2.5964,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.6573,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -4.246714,
+        "longitude": -53.598586
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -54.187446,
+              -4.868318
+            ],
+            [
+              -53.009725,
+              -4.868318
+            ],
+            [
+              -53.009725,
+              -3.62511
+            ],
+            [
+              -54.187446,
+              -3.62511
+            ],
+            [
+              -54.187446,
+              -4.868318
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c005",
+        "mean": 2.3841,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.6428,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -4.246714,
+        "longitude": -52.420865
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -53.009725,
+              -4.868318
+            ],
+            [
+              -51.832005,
+              -4.868318
+            ],
+            [
+              -51.832005,
+              -3.62511
+            ],
+            [
+              -53.009725,
+              -3.62511
+            ],
+            [
+              -53.009725,
+              -4.868318
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c006",
+        "mean": 2.8801,
+        "min": 2.0,
+        "max": 10.0,
+        "stddev": 1.8411,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -4.246714,
+        "longitude": -51.243144
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.832005,
+              -4.868318
+            ],
+            [
+              -50.654284,
+              -4.868318
+            ],
+            [
+              -50.654284,
+              -3.62511
+            ],
+            [
+              -51.832005,
+              -3.62511
+            ],
+            [
+              -51.832005,
+              -4.868318
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c007",
+        "mean": 6.4453,
+        "min": 1.9524,
+        "max": 17.0,
+        "stddev": 4.3407,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -4.246714,
+        "longitude": -50.065423
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -50.654284,
+              -4.868318
+            ],
+            [
+              -49.476563,
+              -4.868318
+            ],
+            [
+              -49.476563,
+              -3.62511
+            ],
+            [
+              -50.654284,
+              -3.62511
+            ],
+            [
+              -50.654284,
+              -4.868318
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c008",
+        "mean": 6.1088,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 3.6627,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -4.246714,
+        "longitude": -48.887702
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.476563,
+              -4.868318
+            ],
+            [
+              -48.298842,
+              -4.868318
+            ],
+            [
+              -48.298842,
+              -3.62511
+            ],
+            [
+              -49.476563,
+              -3.62511
+            ],
+            [
+              -49.476563,
+              -4.868318
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c009",
+        "mean": 6.6137,
+        "min": 2.0,
+        "max": 13.0,
+        "stddev": 2.9577,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -4.246714,
+        "longitude": -47.709981
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -48.298842,
+              -4.868318
+            ],
+            [
+              -47.121121,
+              -4.868318
+            ],
+            [
+              -47.121121,
+              -3.62511
+            ],
+            [
+              -48.298842,
+              -3.62511
+            ],
+            [
+              -48.298842,
+              -4.868318
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c010",
+        "mean": 6.1956,
+        "min": 2.0,
+        "max": 13.0,
+        "stddev": 3.0029,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -4.246714,
+        "longitude": -46.53226
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -47.121121,
+              -4.868318
+            ],
+            [
+              -45.9434,
+              -4.868318
+            ],
+            [
+              -45.9434,
+              -3.62511
+            ],
+            [
+              -47.121121,
+              -3.62511
+            ],
+            [
+              -47.121121,
+              -4.868318
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c000",
+        "mean": 5.2292,
+        "min": 1.9524,
+        "max": 17.0,
+        "stddev": 5.1576,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -3.003506,
+        "longitude": -58.30947
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -58.89833,
+              -3.62511
+            ],
+            [
+              -57.720609,
+              -3.62511
+            ],
+            [
+              -57.720609,
+              -2.381902
+            ],
+            [
+              -58.89833,
+              -2.381902
+            ],
+            [
+              -58.89833,
+              -3.62511
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c001",
+        "mean": 6.0048,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 5.4834,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -3.003506,
+        "longitude": -57.131749
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -57.720609,
+              -3.62511
+            ],
+            [
+              -56.542888,
+              -3.62511
+            ],
+            [
+              -56.542888,
+              -2.381902
+            ],
+            [
+              -57.720609,
+              -2.381902
+            ],
+            [
+              -57.720609,
+              -3.62511
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c002",
+        "mean": 2.2744,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.796,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -3.003506,
+        "longitude": -55.954028
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -56.542888,
+              -3.62511
+            ],
+            [
+              -55.365167,
+              -3.62511
+            ],
+            [
+              -55.365167,
+              -2.381902
+            ],
+            [
+              -56.542888,
+              -2.381902
+            ],
+            [
+              -56.542888,
+              -3.62511
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c003",
+        "mean": 5.421,
+        "min": 1.9524,
+        "max": 17.0,
+        "stddev": 5.286,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -3.003506,
+        "longitude": -54.776307
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -55.365167,
+              -3.62511
+            ],
+            [
+              -54.187446,
+              -3.62511
+            ],
+            [
+              -54.187446,
+              -2.381902
+            ],
+            [
+              -55.365167,
+              -2.381902
+            ],
+            [
+              -55.365167,
+              -3.62511
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c004",
+        "mean": 2.5497,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.625,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -3.003506,
+        "longitude": -53.598586
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -54.187446,
+              -3.62511
+            ],
+            [
+              -53.009725,
+              -3.62511
+            ],
+            [
+              -53.009725,
+              -2.381902
+            ],
+            [
+              -54.187446,
+              -2.381902
+            ],
+            [
+              -54.187446,
+              -3.62511
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c005",
+        "mean": 5.8005,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 3.8198,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -3.003506,
+        "longitude": -52.420865
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -53.009725,
+              -3.62511
+            ],
+            [
+              -51.832005,
+              -3.62511
+            ],
+            [
+              -51.832005,
+              -2.381902
+            ],
+            [
+              -53.009725,
+              -2.381902
+            ],
+            [
+              -53.009725,
+              -3.62511
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c006",
+        "mean": 3.2394,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 2.5585,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -3.003506,
+        "longitude": -51.243144
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.832005,
+              -3.62511
+            ],
+            [
+              -50.654284,
+              -3.62511
+            ],
+            [
+              -50.654284,
+              -2.381902
+            ],
+            [
+              -51.832005,
+              -2.381902
+            ],
+            [
+              -51.832005,
+              -3.62511
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c007",
+        "mean": 3.1033,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 2.743,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -3.003506,
+        "longitude": -50.065423
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -50.654284,
+              -3.62511
+            ],
+            [
+              -49.476563,
+              -3.62511
+            ],
+            [
+              -49.476563,
+              -2.381902
+            ],
+            [
+              -50.654284,
+              -2.381902
+            ],
+            [
+              -50.654284,
+              -3.62511
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c008",
+        "mean": 4.2685,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 2.8246,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -3.003506,
+        "longitude": -48.887702
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.476563,
+              -3.62511
+            ],
+            [
+              -48.298842,
+              -3.62511
+            ],
+            [
+              -48.298842,
+              -2.381902
+            ],
+            [
+              -49.476563,
+              -2.381902
+            ],
+            [
+              -49.476563,
+              -3.62511
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c009",
+        "mean": 5.0212,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 3.1149,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -3.003506,
+        "longitude": -47.709981
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -48.298842,
+              -3.62511
+            ],
+            [
+              -47.121121,
+              -3.62511
+            ],
+            [
+              -47.121121,
+              -2.381902
+            ],
+            [
+              -48.298842,
+              -2.381902
+            ],
+            [
+              -48.298842,
+              -3.62511
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c010",
+        "mean": 4.2086,
+        "min": 2.0,
+        "max": 10.2857,
+        "stddev": 2.9696,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -3.003506,
+        "longitude": -46.53226
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -47.121121,
+              -3.62511
+            ],
+            [
+              -45.9434,
+              -3.62511
+            ],
+            [
+              -45.9434,
+              -2.381902
+            ],
+            [
+              -47.121121,
+              -2.381902
+            ],
+            [
+              -47.121121,
+              -3.62511
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c000",
+        "mean": 2.0947,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.1836,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -1.760298,
+        "longitude": -58.30947
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -58.89833,
+              -2.381902
+            ],
+            [
+              -57.720609,
+              -2.381902
+            ],
+            [
+              -57.720609,
+              -1.138694
+            ],
+            [
+              -58.89833,
+              -1.138694
+            ],
+            [
+              -58.89833,
+              -2.381902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c001",
+        "mean": 2.9182,
+        "min": 1.8571,
+        "max": 17.0,
+        "stddev": 3.2676,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -1.760298,
+        "longitude": -57.131749
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -57.720609,
+              -2.381902
+            ],
+            [
+              -56.542888,
+              -2.381902
+            ],
+            [
+              -56.542888,
+              -1.138694
+            ],
+            [
+              -57.720609,
+              -1.138694
+            ],
+            [
+              -57.720609,
+              -2.381902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c002",
+        "mean": 6.8954,
+        "min": 1.9048,
+        "max": 17.0,
+        "stddev": 5.593,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -1.760298,
+        "longitude": -55.954028
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -56.542888,
+              -2.381902
+            ],
+            [
+              -55.365167,
+              -2.381902
+            ],
+            [
+              -55.365167,
+              -1.138694
+            ],
+            [
+              -56.542888,
+              -1.138694
+            ],
+            [
+              -56.542888,
+              -2.381902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c003",
+        "mean": 7.5639,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 5.2538,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -1.760298,
+        "longitude": -54.776307
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -55.365167,
+              -2.381902
+            ],
+            [
+              -54.187446,
+              -2.381902
+            ],
+            [
+              -54.187446,
+              -1.138694
+            ],
+            [
+              -55.365167,
+              -1.138694
+            ],
+            [
+              -55.365167,
+              -2.381902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c004",
+        "mean": 6.5731,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 4.6646,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -1.760298,
+        "longitude": -53.598586
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -54.187446,
+              -2.381902
+            ],
+            [
+              -53.009725,
+              -2.381902
+            ],
+            [
+              -53.009725,
+              -1.138694
+            ],
+            [
+              -54.187446,
+              -1.138694
+            ],
+            [
+              -54.187446,
+              -2.381902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c005",
+        "mean": 5.5455,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 4.9503,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -1.760298,
+        "longitude": -52.420865
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -53.009725,
+              -2.381902
+            ],
+            [
+              -51.832005,
+              -2.381902
+            ],
+            [
+              -51.832005,
+              -1.138694
+            ],
+            [
+              -53.009725,
+              -1.138694
+            ],
+            [
+              -53.009725,
+              -2.381902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c006",
+        "mean": 3.3413,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 4.0447,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -1.760298,
+        "longitude": -51.243144
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.832005,
+              -2.381902
+            ],
+            [
+              -50.654284,
+              -2.381902
+            ],
+            [
+              -50.654284,
+              -1.138694
+            ],
+            [
+              -51.832005,
+              -1.138694
+            ],
+            [
+              -51.832005,
+              -2.381902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c007",
+        "mean": 3.7277,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 4.1307,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -1.760298,
+        "longitude": -50.065423
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -50.654284,
+              -2.381902
+            ],
+            [
+              -49.476563,
+              -2.381902
+            ],
+            [
+              -49.476563,
+              -1.138694
+            ],
+            [
+              -50.654284,
+              -1.138694
+            ],
+            [
+              -50.654284,
+              -2.381902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c008",
+        "mean": 6.8718,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 5.5439,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -1.760298,
+        "longitude": -48.887702
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.476563,
+              -2.381902
+            ],
+            [
+              -48.298842,
+              -2.381902
+            ],
+            [
+              -48.298842,
+              -1.138694
+            ],
+            [
+              -49.476563,
+              -1.138694
+            ],
+            [
+              -49.476563,
+              -2.381902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c009",
+        "mean": 7.0202,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 2.5973,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -1.760298,
+        "longitude": -47.709981
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -48.298842,
+              -2.381902
+            ],
+            [
+              -47.121121,
+              -2.381902
+            ],
+            [
+              -47.121121,
+              -1.138694
+            ],
+            [
+              -48.298842,
+              -1.138694
+            ],
+            [
+              -48.298842,
+              -2.381902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c010",
+        "mean": 7.1292,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 2.4214,
+        "pixel_count": 9400,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -1.760298,
+        "longitude": -46.53226
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -47.121121,
+              -2.381902
+            ],
+            [
+              -45.9434,
+              -2.381902
+            ],
+            [
+              -45.9434,
+              -1.138694
+            ],
+            [
+              -47.121121,
+              -1.138694
+            ],
+            [
+              -47.121121,
+              -2.381902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c000",
+        "mean": 2.0043,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 0.2,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -0.51709,
+        "longitude": -58.30947
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -58.89833,
+              -1.138694
+            ],
+            [
+              -57.720609,
+              -1.138694
+            ],
+            [
+              -57.720609,
+              0.104514
+            ],
+            [
+              -58.89833,
+              0.104514
+            ],
+            [
+              -58.89833,
+              -1.138694
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c001",
+        "mean": 2.022,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 0.56,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -0.51709,
+        "longitude": -57.131749
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -57.720609,
+              -1.138694
+            ],
+            [
+              -56.542888,
+              -1.138694
+            ],
+            [
+              -56.542888,
+              0.104514
+            ],
+            [
+              -57.720609,
+              0.104514
+            ],
+            [
+              -57.720609,
+              -1.138694
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c002",
+        "mean": 2.0082,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 0.2699,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -0.51709,
+        "longitude": -55.954028
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -56.542888,
+              -1.138694
+            ],
+            [
+              -55.365167,
+              -1.138694
+            ],
+            [
+              -55.365167,
+              0.104514
+            ],
+            [
+              -56.542888,
+              0.104514
+            ],
+            [
+              -56.542888,
+              -1.138694
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c003",
+        "mean": 2.0447,
+        "min": 2.0,
+        "max": 8.0952,
+        "stddev": 0.422,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -0.51709,
+        "longitude": -54.776307
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -55.365167,
+              -1.138694
+            ],
+            [
+              -54.187446,
+              -1.138694
+            ],
+            [
+              -54.187446,
+              0.104514
+            ],
+            [
+              -55.365167,
+              0.104514
+            ],
+            [
+              -55.365167,
+              -1.138694
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c004",
+        "mean": 2.0243,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 0.3705,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -0.51709,
+        "longitude": -53.598586
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -54.187446,
+              -1.138694
+            ],
+            [
+              -53.009725,
+              -1.138694
+            ],
+            [
+              -53.009725,
+              0.104514
+            ],
+            [
+              -54.187446,
+              0.104514
+            ],
+            [
+              -54.187446,
+              -1.138694
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c005",
+        "mean": 2.4999,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 1.6482,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -0.51709,
+        "longitude": -52.420865
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -53.009725,
+              -1.138694
+            ],
+            [
+              -51.832005,
+              -1.138694
+            ],
+            [
+              -51.832005,
+              0.104514
+            ],
+            [
+              -53.009725,
+              0.104514
+            ],
+            [
+              -53.009725,
+              -1.138694
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c006",
+        "mean": 6.6808,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 5.7676,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -0.51709,
+        "longitude": -51.243144
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.832005,
+              -1.138694
+            ],
+            [
+              -50.654284,
+              -1.138694
+            ],
+            [
+              -50.654284,
+              0.104514
+            ],
+            [
+              -51.832005,
+              0.104514
+            ],
+            [
+              -51.832005,
+              -1.138694
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c007",
+        "mean": 5.3527,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 5.348,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -0.51709,
+        "longitude": -50.065423
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -50.654284,
+              -1.138694
+            ],
+            [
+              -49.476563,
+              -1.138694
+            ],
+            [
+              -49.476563,
+              0.104514
+            ],
+            [
+              -50.654284,
+              0.104514
+            ],
+            [
+              -50.654284,
+              -1.138694
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c008",
+        "mean": 12.0067,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 4.0801,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -0.51709,
+        "longitude": -48.887702
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.476563,
+              -1.138694
+            ],
+            [
+              -48.298842,
+              -1.138694
+            ],
+            [
+              -48.298842,
+              0.104514
+            ],
+            [
+              -49.476563,
+              0.104514
+            ],
+            [
+              -49.476563,
+              -1.138694
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c009",
+        "mean": 13.416,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 4.8672,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -0.51709,
+        "longitude": -47.709981
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -48.298842,
+              -1.138694
+            ],
+            [
+              -47.121121,
+              -1.138694
+            ],
+            [
+              -47.121121,
+              0.104514
+            ],
+            [
+              -48.298842,
+              0.104514
+            ],
+            [
+              -48.298842,
+              -1.138694
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c010",
+        "mean": 15.6522,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 2.9865,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": -0.51709,
+        "longitude": -46.53226
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -47.121121,
+              -1.138694
+            ],
+            [
+              -45.9434,
+              -1.138694
+            ],
+            [
+              -45.9434,
+              0.104514
+            ],
+            [
+              -47.121121,
+              0.104514
+            ],
+            [
+              -47.121121,
+              -1.138694
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c000",
+        "mean": 2.0,
+        "min": 2.0,
+        "max": 2.0952,
+        "stddev": 0.001,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 0.726118,
+        "longitude": -58.30947
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -58.89833,
+              0.104514
+            ],
+            [
+              -57.720609,
+              0.104514
+            ],
+            [
+              -57.720609,
+              1.347722
+            ],
+            [
+              -58.89833,
+              1.347722
+            ],
+            [
+              -58.89833,
+              0.104514
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c001",
+        "mean": 2.0009,
+        "min": 2.0,
+        "max": 10.5714,
+        "stddev": 0.0888,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 0.726118,
+        "longitude": -57.131749
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -57.720609,
+              0.104514
+            ],
+            [
+              -56.542888,
+              0.104514
+            ],
+            [
+              -56.542888,
+              1.347722
+            ],
+            [
+              -57.720609,
+              1.347722
+            ],
+            [
+              -57.720609,
+              0.104514
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c002",
+        "mean": 2.2075,
+        "min": 2.0,
+        "max": 10.0,
+        "stddev": 1.0583,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 0.726118,
+        "longitude": -55.954028
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -56.542888,
+              0.104514
+            ],
+            [
+              -55.365167,
+              0.104514
+            ],
+            [
+              -55.365167,
+              1.347722
+            ],
+            [
+              -56.542888,
+              1.347722
+            ],
+            [
+              -56.542888,
+              0.104514
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c003",
+        "mean": 2.0,
+        "min": 2.0,
+        "max": 2.1429,
+        "stddev": 0.0015,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 0.726118,
+        "longitude": -54.776307
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -55.365167,
+              0.104514
+            ],
+            [
+              -54.187446,
+              0.104514
+            ],
+            [
+              -54.187446,
+              1.347722
+            ],
+            [
+              -55.365167,
+              1.347722
+            ],
+            [
+              -55.365167,
+              0.104514
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c004",
+        "mean": 2.0003,
+        "min": 2.0,
+        "max": 2.8571,
+        "stddev": 0.0121,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 0.726118,
+        "longitude": -53.598586
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -54.187446,
+              0.104514
+            ],
+            [
+              -53.009725,
+              0.104514
+            ],
+            [
+              -53.009725,
+              1.347722
+            ],
+            [
+              -54.187446,
+              1.347722
+            ],
+            [
+              -54.187446,
+              0.104514
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c005",
+        "mean": 2.0691,
+        "min": 2.0,
+        "max": 8.5714,
+        "stddev": 0.5484,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 0.726118,
+        "longitude": -52.420865
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -53.009725,
+              0.104514
+            ],
+            [
+              -51.832005,
+              0.104514
+            ],
+            [
+              -51.832005,
+              1.347722
+            ],
+            [
+              -53.009725,
+              1.347722
+            ],
+            [
+              -53.009725,
+              0.104514
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c006",
+        "mean": 5.608,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 3.9154,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 0.726118,
+        "longitude": -51.243144
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.832005,
+              0.104514
+            ],
+            [
+              -50.654284,
+              0.104514
+            ],
+            [
+              -50.654284,
+              1.347722
+            ],
+            [
+              -51.832005,
+              1.347722
+            ],
+            [
+              -51.832005,
+              0.104514
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c007",
+        "mean": 12.281,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 5.3473,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 0.726118,
+        "longitude": -50.065423
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -50.654284,
+              0.104514
+            ],
+            [
+              -49.476563,
+              0.104514
+            ],
+            [
+              -49.476563,
+              1.347722
+            ],
+            [
+              -50.654284,
+              1.347722
+            ],
+            [
+              -50.654284,
+              0.104514
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c008",
+        "mean": 16.9987,
+        "min": 12.1429,
+        "max": 17.0,
+        "stddev": 0.0741,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 0.726118,
+        "longitude": -48.887702
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.476563,
+              0.104514
+            ],
+            [
+              -48.298842,
+              0.104514
+            ],
+            [
+              -48.298842,
+              1.347722
+            ],
+            [
+              -49.476563,
+              1.347722
+            ],
+            [
+              -49.476563,
+              0.104514
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c009",
+        "mean": 17.0,
+        "min": 17.0,
+        "max": 17.0,
+        "stddev": 0.0,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 0.726118,
+        "longitude": -47.709981
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -48.298842,
+              0.104514
+            ],
+            [
+              -47.121121,
+              0.104514
+            ],
+            [
+              -47.121121,
+              1.347722
+            ],
+            [
+              -48.298842,
+              1.347722
+            ],
+            [
+              -48.298842,
+              0.104514
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c010",
+        "mean": 17.0,
+        "min": 17.0,
+        "max": 17.0,
+        "stddev": 0.0,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 0.726118,
+        "longitude": -46.53226
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -47.121121,
+              0.104514
+            ],
+            [
+              -45.9434,
+              0.104514
+            ],
+            [
+              -45.9434,
+              1.347722
+            ],
+            [
+              -47.121121,
+              1.347722
+            ],
+            [
+              -47.121121,
+              0.104514
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c000",
+        "mean": 2.0002,
+        "min": 2.0,
+        "max": 2.381,
+        "stddev": 0.0083,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 1.969326,
+        "longitude": -58.30947
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -58.89833,
+              1.347722
+            ],
+            [
+              -57.720609,
+              1.347722
+            ],
+            [
+              -57.720609,
+              2.59093
+            ],
+            [
+              -58.89833,
+              2.59093
+            ],
+            [
+              -58.89833,
+              1.347722
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c001",
+        "mean": 2.0,
+        "min": 2.0,
+        "max": 2.0,
+        "stddev": 0.0,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 1.969326,
+        "longitude": -57.131749
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -57.720609,
+              1.347722
+            ],
+            [
+              -56.542888,
+              1.347722
+            ],
+            [
+              -56.542888,
+              2.59093
+            ],
+            [
+              -57.720609,
+              2.59093
+            ],
+            [
+              -57.720609,
+              1.347722
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c002",
+        "mean": 4.0476,
+        "min": 2.0,
+        "max": 13.0,
+        "stddev": 3.2641,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 1.969326,
+        "longitude": -55.954028
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -56.542888,
+              1.347722
+            ],
+            [
+              -55.365167,
+              1.347722
+            ],
+            [
+              -55.365167,
+              2.59093
+            ],
+            [
+              -56.542888,
+              2.59093
+            ],
+            [
+              -56.542888,
+              1.347722
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c003",
+        "mean": 2.0,
+        "min": 2.0,
+        "max": 2.1429,
+        "stddev": 0.0021,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 1.969326,
+        "longitude": -54.776307
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -55.365167,
+              1.347722
+            ],
+            [
+              -54.187446,
+              1.347722
+            ],
+            [
+              -54.187446,
+              2.59093
+            ],
+            [
+              -55.365167,
+              2.59093
+            ],
+            [
+              -55.365167,
+              1.347722
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c004",
+        "mean": 2.0007,
+        "min": 2.0,
+        "max": 4.8571,
+        "stddev": 0.0311,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 1.969326,
+        "longitude": -53.598586
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -54.187446,
+              1.347722
+            ],
+            [
+              -53.009725,
+              1.347722
+            ],
+            [
+              -53.009725,
+              2.59093
+            ],
+            [
+              -54.187446,
+              2.59093
+            ],
+            [
+              -54.187446,
+              1.347722
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c005",
+        "mean": 2.0013,
+        "min": 2.0,
+        "max": 2.5714,
+        "stddev": 0.0195,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 1.969326,
+        "longitude": -52.420865
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -53.009725,
+              1.347722
+            ],
+            [
+              -51.832005,
+              1.347722
+            ],
+            [
+              -51.832005,
+              2.59093
+            ],
+            [
+              -53.009725,
+              2.59093
+            ],
+            [
+              -53.009725,
+              1.347722
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c006",
+        "mean": 4.008,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 3.8716,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 1.969326,
+        "longitude": -51.243144
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.832005,
+              1.347722
+            ],
+            [
+              -50.654284,
+              1.347722
+            ],
+            [
+              -50.654284,
+              2.59093
+            ],
+            [
+              -51.832005,
+              2.59093
+            ],
+            [
+              -51.832005,
+              1.347722
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c007",
+        "mean": 14.5417,
+        "min": 2.0,
+        "max": 17.0,
+        "stddev": 4.2823,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 1.969326,
+        "longitude": -50.065423
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -50.654284,
+              1.347722
+            ],
+            [
+              -49.476563,
+              1.347722
+            ],
+            [
+              -49.476563,
+              2.59093
+            ],
+            [
+              -50.654284,
+              2.59093
+            ],
+            [
+              -50.654284,
+              1.347722
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c008",
+        "mean": 17.0,
+        "min": 17.0,
+        "max": 17.0,
+        "stddev": 0.0,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 1.969326,
+        "longitude": -48.887702
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.476563,
+              1.347722
+            ],
+            [
+              -48.298842,
+              1.347722
+            ],
+            [
+              -48.298842,
+              2.59093
+            ],
+            [
+              -49.476563,
+              2.59093
+            ],
+            [
+              -49.476563,
+              1.347722
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c009",
+        "mean": 17.0,
+        "min": 17.0,
+        "max": 17.0,
+        "stddev": 0.0,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 1.969326,
+        "longitude": -47.709981
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -48.298842,
+              1.347722
+            ],
+            [
+              -47.121121,
+              1.347722
+            ],
+            [
+              -47.121121,
+              2.59093
+            ],
+            [
+              -48.298842,
+              2.59093
+            ],
+            [
+              -48.298842,
+              1.347722
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c010",
+        "mean": 17.0,
+        "min": 17.0,
+        "max": 17.0,
+        "stddev": 0.0,
+        "pixel_count": 9306,
+        "units": "class",
+        "dataset": "modis_landcover",
+        "band": "LC_Type1",
+        "latitude": 1.969326,
+        "longitude": -46.53226
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -47.121121,
+              1.347722
+            ],
+            [
+              -45.9434,
+              1.347722
+            ],
+            [
+              -45.9434,
+              2.59093
+            ],
+            [
+              -47.121121,
+              2.59093
+            ],
+            [
+              -47.121121,
+              1.347722
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "metadata": {
+    "dataset": "MODIS/061/MCD12Q1",
+    "band": "LC_Type1",
+    "units": "class",
+    "grid_cells": 110,
+    "snapshot": "overall",
+    "period": "2001-01-01..2021-12-31",
+    "note": "Polygon values are area means of valid pixels within each cell at the product's native resolution; they are not resampled rasters."
+  }
+}

@@ -1,0 +1,512 @@
+{
+  "statistics": {
+    "units": "class",
+    "dataset": "modis_landcover",
+    "band": "LC_Type1",
+    "temporal": {
+      "description": "Statistics over the area-mean time series (one value per observation timestamp).",
+      "count": 21.0,
+      "mean": 5.4163,
+      "median": 5.4443,
+      "std": 0.1344,
+      "min": 5.1808,
+      "max": 5.5651,
+      "range": 0.3843,
+      "p05": 5.1872,
+      "p25": 5.3154,
+      "p75": 5.5429,
+      "p95": 5.5646,
+      "iqr": 0.2275,
+      "skewness": -0.5331,
+      "standard_error": 0.0293,
+      "mean_ci95": [
+        5.3588,
+        5.4737
+      ],
+      "first_timestamp": "2001",
+      "last_timestamp": "2021",
+      "timestamps": 21,
+      "total_pixels_observed": 21009513
+    },
+    "spatial": {
+      "description": "Statistics over the analysis grid: one mean value per grid cell for the overall period.",
+      "grid_cells_reported": 110,
+      "count": 110.0,
+      "mean": 5.4114,
+      "median": 3.7791,
+      "std": 4.1137,
+      "min": 2.0,
+      "max": 17.0,
+      "range": 15.0,
+      "p05": 2.0003,
+      "p25": 2.2746,
+      "p75": 7.0193,
+      "p95": 16.3928,
+      "iqr": 4.7447,
+      "skewness": 1.4883,
+      "standard_error": 0.3922,
+      "mean_ci95": [
+        4.6426,
+        6.1802
+      ],
+      "cell_size_km": 134.283,
+      "coverage": {
+        "grid_cells_total": 110,
+        "grid_cells_with_valid_data": 110,
+        "fraction_with_valid_data": 1.0,
+        "note": "Grid cells without valid data (cloud, quality flags, outside the product footprint) are excluded from statistics rather than filled."
+      }
+    }
+  },
+  "trend": {
+    "available": false,
+    "not_requested": true,
+    "reason": "The analysis plan did not request 'trend' for this question."
+  },
+  "change": {
+    "available": false,
+    "not_requested": true,
+    "reason": "The analysis plan did not request 'change_detection' for this question."
+  },
+  "anomaly": {
+    "available": false,
+    "not_requested": true,
+    "reason": "The analysis plan did not request 'anomaly' for this question."
+  },
+  "ranking": {
+    "available": false,
+    "not_requested": true,
+    "reason": "The analysis plan did not request 'zonal_ranking' for this question."
+  },
+  "hotspot": {
+    "available": false,
+    "not_requested": true,
+    "reason": "The analysis plan did not request 'hotspot_ranking' for this question."
+  },
+  "distribution": {
+    "available": false,
+    "not_requested": true,
+    "reason": "The analysis plan did not request 'distribution' for this question."
+  },
+  "monthly_climatology": [],
+  "annual_aggregation": [],
+  "monthly_precipitation_totals": [],
+  "class_composition": {
+    "available": true,
+    "band": "LC_Type1",
+    "classes": [
+      {
+        "class_value": 2,
+        "label": "Evergreen broadleaf forest",
+        "colour": "#086a10",
+        "pixel_count": 2440643,
+        "percent": 61.016,
+        "area_km2": 610160.75
+      },
+      {
+        "class_value": 9,
+        "label": "Savanna",
+        "colour": "#fbff13",
+        "pixel_count": 610364,
+        "percent": 15.259,
+        "area_km2": 152591.0
+      },
+      {
+        "class_value": 17,
+        "label": "Water body",
+        "colour": "#1c0dff",
+        "pixel_count": 408683,
+        "percent": 10.217,
+        "area_km2": 102170.75
+      },
+      {
+        "class_value": 10,
+        "label": "Grassland",
+        "colour": "#b6ff05",
+        "pixel_count": 250659,
+        "percent": 6.267,
+        "area_km2": 62664.75
+      },
+      {
+        "class_value": 8,
+        "label": "Woody savanna",
+        "colour": "#dade48",
+        "pixel_count": 223839,
+        "percent": 5.596,
+        "area_km2": 55959.75
+      },
+      {
+        "class_value": 11,
+        "label": "Permanent wetland",
+        "colour": "#27ff87",
+        "pixel_count": 51575,
+        "percent": 1.289,
+        "area_km2": 12893.75
+      },
+      {
+        "class_value": 12,
+        "label": "Cropland",
+        "colour": "#c24f44",
+        "pixel_count": 9109,
+        "percent": 0.228,
+        "area_km2": 2277.25
+      },
+      {
+        "class_value": 4,
+        "label": "Deciduous broadleaf forest",
+        "colour": "#78d203",
+        "pixel_count": 1944,
+        "percent": 0.049,
+        "area_km2": 486.0
+      },
+      {
+        "class_value": 13,
+        "label": "Urban and built-up",
+        "colour": "#a5a5a5",
+        "pixel_count": 1711,
+        "percent": 0.043,
+        "area_km2": 427.75
+      },
+      {
+        "class_value": 5,
+        "label": "Mixed forest",
+        "colour": "#009900",
+        "pixel_count": 1056,
+        "percent": 0.026,
+        "area_km2": 264.0
+      },
+      {
+        "class_value": 6,
+        "label": "Closed shrubland",
+        "colour": "#c6b044",
+        "pixel_count": 222,
+        "percent": 0.006,
+        "area_km2": 55.5
+      },
+      {
+        "class_value": 16,
+        "label": "Barren or sparsely vegetated",
+        "colour": "#f9ffa4",
+        "pixel_count": 163,
+        "percent": 0.004,
+        "area_km2": 40.75
+      },
+      {
+        "class_value": 14,
+        "label": "Cropland / natural vegetation mosaic",
+        "colour": "#ff6a4d",
+        "pixel_count": 8,
+        "percent": 0.0,
+        "area_km2": 2.0
+      },
+      {
+        "class_value": 7,
+        "label": "Open shrubland",
+        "colour": "#dcd159",
+        "pixel_count": 5,
+        "percent": 0.0,
+        "area_km2": 1.25
+      },
+      {
+        "class_value": 1,
+        "label": "Evergreen needleleaf forest",
+        "colour": "#05450a",
+        "pixel_count": 1,
+        "percent": 0.0,
+        "area_km2": 0.25
+      }
+    ],
+    "total_pixels": 3999982,
+    "pixel_area_m2": 250000.0,
+    "class_table": {
+      "1": {
+        "label": "Evergreen needleleaf forest",
+        "colour": "#05450a"
+      },
+      "2": {
+        "label": "Evergreen broadleaf forest",
+        "colour": "#086a10"
+      },
+      "3": {
+        "label": "Deciduous needleleaf forest",
+        "colour": "#54a708"
+      },
+      "4": {
+        "label": "Deciduous broadleaf forest",
+        "colour": "#78d203"
+      },
+      "5": {
+        "label": "Mixed forest",
+        "colour": "#009900"
+      },
+      "6": {
+        "label": "Closed shrubland",
+        "colour": "#c6b044"
+      },
+      "7": {
+        "label": "Open shrubland",
+        "colour": "#dcd159"
+      },
+      "8": {
+        "label": "Woody savanna",
+        "colour": "#dade48"
+      },
+      "9": {
+        "label": "Savanna",
+        "colour": "#fbff13"
+      },
+      "10": {
+        "label": "Grassland",
+        "colour": "#b6ff05"
+      },
+      "11": {
+        "label": "Permanent wetland",
+        "colour": "#27ff87"
+      },
+      "12": {
+        "label": "Cropland",
+        "colour": "#c24f44"
+      },
+      "13": {
+        "label": "Urban and built-up",
+        "colour": "#a5a5a5"
+      },
+      "14": {
+        "label": "Cropland / natural vegetation mosaic",
+        "colour": "#ff6a4d"
+      },
+      "15": {
+        "label": "Snow and ice",
+        "colour": "#69fff8"
+      },
+      "16": {
+        "label": "Barren or sparsely vegetated",
+        "colour": "#f9ffa4"
+      },
+      "17": {
+        "label": "Water body",
+        "colour": "#1c0dff"
+      }
+    },
+    "water_summary": null,
+    "note": "Shares are pixel counts, so each pixel contributes one observation regardless of the class mix inside it. This is not an area-weighted sub-pixel estimate."
+  },
+  "class_change": {
+    "available": true,
+    "band": "LC_Type1",
+    "start_year": 2001,
+    "end_year": 2021,
+    "pixels_compared": 3999980,
+    "pixels_stable": 3352166,
+    "pixels_changed": 647814,
+    "percent_changed": 16.195,
+    "transitions": [
+      {
+        "from_class": 2,
+        "from_label": "Evergreen broadleaf forest",
+        "to_class": 8,
+        "to_label": "Woody savanna",
+        "pixels": 118770,
+        "percent_of_area": 2.969
+      },
+      {
+        "from_class": 2,
+        "from_label": "Evergreen broadleaf forest",
+        "to_class": 9,
+        "to_label": "Savanna",
+        "pixels": 100974,
+        "percent_of_area": 2.524
+      },
+      {
+        "from_class": 9,
+        "from_label": "Savanna",
+        "to_class": 10,
+        "to_label": "Grassland",
+        "pixels": 76844,
+        "percent_of_area": 1.921
+      },
+      {
+        "from_class": 10,
+        "from_label": "Grassland",
+        "to_class": 9,
+        "to_label": "Savanna",
+        "pixels": 68775,
+        "percent_of_area": 1.719
+      },
+      {
+        "from_class": 2,
+        "from_label": "Evergreen broadleaf forest",
+        "to_class": 10,
+        "to_label": "Grassland",
+        "pixels": 60010,
+        "percent_of_area": 1.5
+      },
+      {
+        "from_class": 8,
+        "from_label": "Woody savanna",
+        "to_class": 9,
+        "to_label": "Savanna",
+        "pixels": 50839,
+        "percent_of_area": 1.271
+      },
+      {
+        "from_class": 8,
+        "from_label": "Woody savanna",
+        "to_class": 2,
+        "to_label": "Evergreen broadleaf forest",
+        "pixels": 36303,
+        "percent_of_area": 0.908
+      },
+      {
+        "from_class": 9,
+        "from_label": "Savanna",
+        "to_class": 8,
+        "to_label": "Woody savanna",
+        "pixels": 32723,
+        "percent_of_area": 0.818
+      },
+      {
+        "from_class": 9,
+        "from_label": "Savanna",
+        "to_class": 2,
+        "to_label": "Evergreen broadleaf forest",
+        "pixels": 16590,
+        "percent_of_area": 0.415
+      },
+      {
+        "from_class": 11,
+        "from_label": "Permanent wetland",
+        "to_class": 2,
+        "to_label": "Evergreen broadleaf forest",
+        "pixels": 15886,
+        "percent_of_area": 0.397
+      },
+      {
+        "from_class": 8,
+        "from_label": "Woody savanna",
+        "to_class": 10,
+        "to_label": "Grassland",
+        "pixels": 14259,
+        "percent_of_area": 0.356
+      },
+      {
+        "from_class": 10,
+        "from_label": "Grassland",
+        "to_class": 2,
+        "to_label": "Evergreen broadleaf forest",
+        "pixels": 6863,
+        "percent_of_area": 0.172
+      },
+      {
+        "from_class": 10,
+        "from_label": "Grassland",
+        "to_class": 8,
+        "to_label": "Woody savanna",
+        "pixels": 6452,
+        "percent_of_area": 0.161
+      },
+      {
+        "from_class": 11,
+        "from_label": "Permanent wetland",
+        "to_class": 10,
+        "to_label": "Grassland",
+        "pixels": 6148,
+        "percent_of_area": 0.154
+      },
+      {
+        "from_class": 11,
+        "from_label": "Permanent wetland",
+        "to_class": 9,
+        "to_label": "Savanna",
+        "pixels": 4735,
+        "percent_of_area": 0.118
+      },
+      {
+        "from_class": 9,
+        "from_label": "Savanna",
+        "to_class": 12,
+        "to_label": "Cropland",
+        "pixels": 3788,
+        "percent_of_area": 0.095
+      },
+      {
+        "from_class": 4,
+        "from_label": "Deciduous broadleaf forest",
+        "to_class": 9,
+        "to_label": "Savanna",
+        "pixels": 2917,
+        "percent_of_area": 0.073
+      },
+      {
+        "from_class": 11,
+        "from_label": "Permanent wetland",
+        "to_class": 8,
+        "to_label": "Woody savanna",
+        "pixels": 2829,
+        "percent_of_area": 0.071
+      },
+      {
+        "from_class": 10,
+        "from_label": "Grassland",
+        "to_class": 12,
+        "to_label": "Cropland",
+        "pixels": 2289,
+        "percent_of_area": 0.057
+      },
+      {
+        "from_class": 2,
+        "from_label": "Evergreen broadleaf forest",
+        "to_class": 11,
+        "to_label": "Permanent wetland",
+        "pixels": 2237,
+        "percent_of_area": 0.056
+      },
+      {
+        "from_class": 4,
+        "from_label": "Deciduous broadleaf forest",
+        "to_class": 2,
+        "to_label": "Evergreen broadleaf forest",
+        "pixels": 1525,
+        "percent_of_area": 0.038
+      },
+      {
+        "from_class": 5,
+        "from_label": "Mixed forest",
+        "to_class": 9,
+        "to_label": "Savanna",
+        "pixels": 1373,
+        "percent_of_area": 0.034
+      },
+      {
+        "from_class": 5,
+        "from_label": "Mixed forest",
+        "to_class": 2,
+        "to_label": "Evergreen broadleaf forest",
+        "pixels": 1350,
+        "percent_of_area": 0.034
+      },
+      {
+        "from_class": 4,
+        "from_label": "Deciduous broadleaf forest",
+        "to_class": 10,
+        "to_label": "Grassland",
+        "pixels": 1281,
+        "percent_of_area": 0.032
+      },
+      {
+        "from_class": 11,
+        "from_label": "Permanent wetland",
+        "to_class": 17,
+        "to_label": "Water body",
+        "pixels": 1081,
+        "percent_of_area": 0.027
+      }
+    ],
+    "note": "Derived by encoding the first-year class as class*100 + last-year class and counting co-occurring pixels. Classification errors propagate directly into these transitions.",
+    "limitations": [
+      "Each yearly layer is classified independently, so some 'change' is classification noise.",
+      "Pixels absent in either year are excluded, which can bias shares for areas with missing data."
+    ]
+  },
+  "regional_comparison": null
+}
